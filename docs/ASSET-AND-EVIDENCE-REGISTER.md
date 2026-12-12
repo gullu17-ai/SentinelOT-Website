@@ -61,7 +61,7 @@ At the user's request, How it works now reuses the four existing FYP poster equi
 
 - `hmi-panel.jpg`: Siemens HMI panel; poster provenance records https://www.dmarktech.com/wp-content/uploads/simatic-hmi-basic-panel-ktp700-front.jpg .
 - `managed-switch.jpg`: Moxa managed switch; poster provenance records https://www.moxa.com/en/getattachment/Products/INDUSTRIAL-NETWORK-INFRASTRUCTURE/Ethernet-Switches/Layer-2-Managed-Switches/EDS-408A-Series/EDS-408A/moxa-eds-408a-image.jpg .
-- `plc-controller.png`: Siemens controller; poster provenance records https://static.siemens.com/mimes/10001000PNG/P_ST70_XX_04845P.png .
-- `raspberry-pi-case.png`: the case illustration supplied in the poster assets. No independent source or usage license is recorded in the poster source map; no license verification is claimed.
+- `plc-controller.webp` (converted from the poster PNG, resized to 500 px wide): Siemens controller; poster provenance records https://static.siemens.com/mimes/10001000PNG/P_ST70_XX_04845P.png .
+- `raspberry-pi-case.webp` (converted from the poster PNG, resized to 600 px wide): the case illustration supplied in the poster assets. No independent source or usage license is recorded in the poster source map; no license verification is claimed.
 
 These are illustrative equipment images from the user-supplied poster, not photographs of deployed SentinelOT hardware or claims of vendor endorsement. Original image files and proportions are preserved. CSS frames suppress excess white margins while keeping each device visible. The architecture labels distinguish the live control path, copied capture traffic, planned Raspberry Pi 5 platform, local analysis and separate management connection. No monitoring-project code or the poster itself was changed.

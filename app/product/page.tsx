@@ -16,10 +16,10 @@ const sections = [
   { id: 'how-it-works', label: 'How it works' }, { id: 'hardware', label: 'Hardware concept' }, { id: 'demo', label: 'Demo' },
   { id: 'use-cases', label: 'Use cases' }, { id: 'questions', label: 'FAQ' },
 ];
-export const metadata = pageMetadata('OT/ICS Monitoring Platform', 'Explore SentinelOT passive asset discovery, Modbus TCP, S7comm, DNP3 and EtherNet/IP evidence, explainable alerts and offline vulnerability matching.', '/product/');
+export const metadata = pageMetadata('OT/ICS Monitoring Prototype & Protocols', 'Passive asset discovery, Modbus TCP, S7comm, DNP3 and EtherNet/IP evidence, explainable alerts and offline vulnerability matching in a lab prototype.', '/product/');
 export default function Product() {
   return <>
-    <PageSchema name="OT/ICS Monitoring Platform" path="/product/" description="SentinelOT capabilities, industrial protocol scope, dashboard evidence and proposed physical architecture." />
+    <PageSchema name="OT/ICS Monitoring Prototype & Protocols" path="/product/" description="SentinelOT capabilities, industrial protocol scope, dashboard evidence and proposed physical architecture." />
     <StructuredData data={{ '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: productFaqs.map(item => ({ '@type': 'Question', name: item.question, acceptedAnswer: { '@type': 'Answer', text: item.answer } })) }} />
     <section className="page-intro has-aside shell">
       <div><p className="eyebrow">The SentinelOT platform</p><h1>From network traffic <br />to a clearer picture.</h1><p>Discover observed assets, inspect industrial operations and investigate alerts. Keep the evidence close to your process.</p></div>

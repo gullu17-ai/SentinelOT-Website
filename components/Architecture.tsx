@@ -10,13 +10,13 @@ export default function Architecture() {
         <span className="connector" role="img" aria-label="bidirectional control traffic"><ArrowLeftRight size={26} /></span>
         <figure className="equipment-node"><div className="equipment-photo equipment-switch"><img src="/media/architecture/managed-switch.jpg" alt="Illustrative Moxa industrial managed switch from the FYP poster." width="456" height="456" loading="lazy" /></div><figcaption><strong>Managed switch</strong><span>Mirror port / SPAN</span></figcaption></figure>
         <span className="connector" role="img" aria-label="bidirectional control traffic"><ArrowLeftRight size={26} /></span>
-        <figure className="equipment-node"><div className="equipment-photo equipment-plc"><img src="/media/architecture/plc-controller.png" alt="Illustrative Siemens S7-1200 controller from the FYP poster, not the current virtual lab controller." width="1000" height="891" loading="lazy" /></div><figcaption><strong>PLC / RTU</strong><span>Process controller</span></figcaption></figure>
+        <figure className="equipment-node"><div className="equipment-photo equipment-plc"><img src="/media/architecture/plc-controller.webp" alt="Illustrative Siemens S7-1200 controller from the FYP poster, not the current virtual lab controller." width="500" height="446" loading="lazy" /></div><figcaption><strong>PLC / RTU</strong><span>Process controller</span></figcaption></figure>
       </div>
       <div className="capture-line"><span aria-hidden="true"><ArrowDown size={34} /></span><p>SPAN / mirrored traffic <br /><strong>Capture connection · Copied packets only</strong></p></div>
       <div className="poster-appliance">
         <header className="poster-appliance-header"><img src="/media/sentinelot-mark.svg" alt="" width="80" height="60" /><div><h3>SentinelOT Appliance</h3><p>Raspberry Pi 5 · Planned hardware platform</p></div></header>
         <div className="poster-appliance-body">
-          <figure className="poster-hardware"><div className="equipment-photo equipment-pi"><img src="/media/architecture/raspberry-pi-case.png" alt="Raspberry Pi case illustration from the FYP poster, representing the planned hardware platform." width="800" height="800" loading="lazy" /></div><figcaption>Hardware Platform</figcaption></figure>
+          <figure className="poster-hardware"><div className="equipment-photo equipment-pi"><img src="/media/architecture/raspberry-pi-case.webp" alt="Raspberry Pi case illustration from the FYP poster, representing the planned hardware platform." width="600" height="600" loading="lazy" /></div><figcaption>Hardware Platform</figcaption></figure>
           <div className="poster-modules">
             <div className="poster-discovery-row"><div className="poster-module">Passive Monitoring</div><span role="img" aria-label="then"><Arrow size={22} /></span><div className="poster-module">Asset Discovery</div></div>
             <div className="poster-flow-down" aria-hidden="true"><ArrowDown size={22} /></div>

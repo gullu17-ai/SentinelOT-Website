@@ -1,5 +1,5 @@
-import { redirect } from 'next/navigation';
+import { permanentRedirect } from 'next/navigation';
 
 export default function LegacyPage() {
-  redirect('/product/#how-it-works');
+  permanentRedirect('/product/#how-it-works');
 }

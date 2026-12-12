@@ -3,7 +3,7 @@ import StatusPanel from '@/components/StatusPanel';
 import { pageMetadata } from '@/lib/metadata';
 import Link from 'next/link';
 import { Arrow, BriefLink, ContactBand } from '@/components/Site';
-export const metadata = pageMetadata('OT/ICS Security Research & Evidence', 'The research behind SentinelOT: protocol semantics, configurable rules, dataset validation and transparent limitations.', '/research/');
+export const metadata = pageMetadata('OT/ICS Security Research & Evidence', 'The research behind the SentinelOT prototype: protocol semantics, configurable rules, public dataset validation and a clear account of current limitations.', '/research/');
 const evidence = [
   ['Protocol semantics before labels', 'Detection uses decoded operations, request direction and configured thresholds. The goal is to connect an alert to the industrial action behind it. An authorized source does not prove operator intent; investigation still needs process context.'],
   ['Configurable, traceable rules', 'Rules express operations, allowlists and stateful conditions such as write bursts and communication gaps. Each rule identifier connects an alert to its logic. Thresholds require tuning to the site’s normal operating cycle.'],

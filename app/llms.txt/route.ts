@@ -1,4 +1,4 @@
-import { siteUrl } from '@/lib/content';
+import { lastUpdated, siteUrl } from '@/lib/content';
 
 export const dynamic = 'force-static';
 
@@ -9,6 +9,10 @@ export function GET() {
 
 SentinelOT provides passive industrial traffic monitoring, observed asset discovery, explainable protocol-aware alerts and local vulnerability matching. The public website contains static product evidence and is separate from the operational monitoring dashboard.
 
+Name note: SentinelOT here means the FAST NUCES Islamabad research prototype described on this website. It is not SentinelOne or Microsoft Sentinel.
+
+Last updated: ${lastUpdated.iso}
+
 ## Official pages
 - [Overview](${siteUrl}/): Project identity, capabilities and product screenshots.
 - [Product](${siteUrl}/product/): Dashboard views, protocol scope, proposed architecture and common questions.
@@ -16,9 +20,15 @@ SentinelOT provides passive industrial traffic monitoring, observed asset discov
 - [Team and contact](${siteUrl}/about/): Muhammad Abdullah and Usman Khan; approved contact details.
 
 ## Scope and limitations
+- [Protocol scope](${siteUrl}/product/#protocols): Evidence scope and limitations for each protocol.
+- [Known limitations](${siteUrl}/research/#limitations): Capture, identity, dataset and deployment gaps.
+
 The four in-scope protocols are Modbus TCP, Siemens S7comm, DNP3 and EtherNet/IP/CIP. Scope does not imply every protocol operation is supported. The current product is a research prototype, not a production-ready deployment. Raspberry Pi hardware deployment and machine-learning anomaly detection remain roadmap items. Intended industrial applications are not verified customer deployments.
 
 ## Evidence
+- [Dashboard views](${siteUrl}/product/#platform): Captured screenshots of the running prototype.
+- [Product brief](${siteUrl}/downloads/sentinelot-product-brief.pdf): Two-page PDF summary.
+
 Dashboard screenshots are genuine captures of retained lab data from 15 November 2026, with Data Stale status preserved. A demonstration recording has not yet been supplied. Automated test coverage and selected public dataset scenarios do not establish real-world detection effectiveness.
 `, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }
