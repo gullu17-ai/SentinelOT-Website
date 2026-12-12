@@ -30,7 +30,7 @@ export default function Home() {
     <section className="statement-band">
       <div className="shell">
         <div className="statement-layout">
-          <div><p className="eyebrow">Local by design</p><h2>Your network.<br />Your evidence.<br /><span>Kept local.</span></h2></div>
+          <div><p className="eyebrow">Local by design</p><h2>Your network. <br />Your evidence. <br /><span>Kept local.</span></h2></div>
           <div><p>SentinelOT is an offline-first OT/ICS security research prototype developed at FAST NUCES Islamabad. It turns copied industrial network traffic into assets, events and explainable alerts, with evidence you can examine locally.</p><Link href="/product/#how-it-works" className="light-link">See how it works <Arrow /></Link></div>
         </div>
         <ul className="principles">{localPrinciples.map(item => { const Icon = principleIcons[item.id as keyof typeof principleIcons]; return <li key={item.id}><span className="principle-icon"><Icon size={20} /></span><strong>{item.title}</strong><p>{item.body}</p></li>; })}</ul>
@@ -38,7 +38,7 @@ export default function Home() {
     </section>
 
     <section className="section shell">
-      <div className="section-heading"><div><p className="eyebrow">A practical starting point</p><h2>Know the network.<br />Understand the change.</h2></div><p>Move from an unfamiliar endpoint to the industrial operation behind an alert.</p></div>
+      <div className="section-heading"><div><p className="eyebrow">A practical starting point</p><h2>Know the network. <br />Understand the change.</h2></div><p>Move from an unfamiliar endpoint to the industrial operation behind an alert.</p></div>
       <div className="feature-cards">{capabilities.map(item => { const Icon = capabilityIcons[item.id]; return <Link key={item.id} href={`/product/#${item.id}`} className="feature-card">
         <span className="icon-tile"><Icon size={22} /></span>
         <h3>{item.benefit}</h3>
@@ -51,7 +51,7 @@ export default function Home() {
       <div className="shell network-layout">
         <div className="network-copy">
           <p className="eyebrow">How it sits on your network</p>
-          <h2>Watches a copy.<br />Stays out of control.</h2>
+          <h2>Watches a copy. <br />Stays out of control.</h2>
           <p>A managed switch mirror port or network TAP sends SentinelOT a copy of the traffic between HMI and PLC. The control path carries on exactly as before.</p>
           <ol className="network-steps">
             <li><strong>Mirror</strong><span>The switch or TAP copies industrial traffic.</span></li>
@@ -65,7 +65,7 @@ export default function Home() {
     </section>
 
     <section className="section shell">
-      <div className="section-heading"><div><p className="eyebrow">Intended applications</p><h2>Built with industrial<br />environments in mind.</h2></div><p>Process environments where operational context matters. These are intended applications; field deployments are still ahead.</p></div>
+      <div className="section-heading"><div><p className="eyebrow">Intended applications</p><h2>Built with industrial <br />environments in mind.</h2></div><p>Process environments where operational context matters. These are intended applications; field deployments are still ahead.</p></div>
       <div className="application-tiles">{applications.map(([name, description]) => { const Icon = applicationIcons[name]; return <article key={name}><span className="icon-tile is-outline"><Icon size={22} /></span><h3>{name}</h3><p>{description}</p></article>; })}</div>
       <Link href="/product/#use-cases" className="text-link section-more">Explore the use cases <Arrow /></Link>
     </section>
@@ -74,7 +74,7 @@ export default function Home() {
       <div className="shell research-teaser">
         <div>
           <p className="eyebrow">From research to real-world evaluation</p>
-          <h2>Trust starts<br />with evidence.</h2>
+          <h2>Trust starts <br />with evidence.</h2>
           <p className="lead">A working research prototype. A clear path to what comes next.</p>
           <p>SentinelOT combines protocol-aware rules with public dataset validation. We make the tested scope, open questions and hardware roadmap visible.</p>
           <div className="intro-actions"><Link className="text-link" href="/research/">Read the research <Arrow /></Link></div>

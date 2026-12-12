@@ -31,10 +31,10 @@ The deployable static files are in `out/`. The verification helper checks intern
 
 ## Pages and public content
 
-- `/`: centered product-led hero, current dashboard interface captures, benefits and intended applications.
-- `/product/`: screenshot tabs and original-resolution expansion, capabilities, protocol scope, architecture, optional 3D hardware concept and planned demo sequence.
-- `/research/`: validation approach, known limitations and roadmap.
-- `/about/`: team roles and direct email contact links.
+- `/`: centered hero with a research-prototype badge, the dashboard gallery directly beneath it, protocol chips, local-by-design principles, capability cards, the network animation in its own section, application tiles and a lab/planned status checklist.
+- `/product/`: key-facts intro, sticky section menu, screenshot tabs and original-resolution expansion, capabilities, protocol scope, architecture, optional 3D hardware concept, planned demo sequence, use cases and FAQ.
+- `/research/`: public-dataset intro panel, development status with the lab/planned checklist, approach cards, known limitations and a roadmap timeline.
+- `/about/`: team-at-a-glance intro, mission, team cards with initials (no portraits) and direct email contact links.
 - `/downloads/sentinelot-product-brief.pdf`: two-page customer/investor brief.
 
 Public-facing roles and email mappings were approved by the user. Abdullah and Usman are the website’s listed team members and primary contacts. There is no contact form or backend.
@@ -43,9 +43,11 @@ How it works uses the HMI, managed switch, PLC and Raspberry Pi case images from
 
 ## Mobile layouts and browser verification
 
-Mobile gallery tabs use readable two-column controls with 48px touch targets. Screenshot inspection keeps its Close control above a separately scrollable image. Short landscape menus scroll within the available viewport; dynamic viewport sizes have conventional viewport fallbacks. Page zoom remains enabled.
+Gallery tabs are wrapping pill buttons with 44px touch targets. On small screens, tapping the screenshot (or Expand screenshot) opens the original-resolution view. Screenshot inspection keeps its Close control above a separately scrollable image. Short landscape menus scroll within the available viewport; dynamic viewport sizes have conventional viewport fallbacks. Page zoom remains enabled.
 
 All four pages were checked in the in-app browser at 320px, 390px, 768px and 844px landscape, without horizontal document overflow. Menu and dialog behavior was also checked at 568 × 320. Desktop and mobile screenshots were reviewed. Actual Safari/iPhone and Android Chrome hardware verification is still pending; these checks do not establish universal browser compatibility. See `docs/VERIFICATION.md`.
+
+The December 2026 design refinement was reviewed in headless Chromium screenshots at 1440px and 390px for all four pages (plus 820px for Home), and the exported site was measured for horizontal overflow at 320px, 390px, 820px and 1440px on all four pages with none found. Interactive behaviour (menus, dialog, sticky section menu, 3D viewer) was not re-tested by hand in that pass.
 
 ## Homepage pointer effects
 
@@ -53,7 +55,11 @@ Fine-pointer desktops use a small SVG teal-dot/lime-ring cursor, retaining the n
 
 ## Homepage network animation
 
-The homepage includes an illustrative HMI/switch/PLC network with a mirrored-traffic branch to SentinelOT. It reuses the poster equipment images and explicitly labels the flow as illustrative, not live monitoring. Small CSS signal traces animate without a rendering library, video or monitoring API. Pause/Play is keyboard accessible. Reduced-motion preferences disable the animation, and visibility observers pause it offscreen or while the document is hidden.
+The homepage includes, in its own “How it sits on your network” section, an illustrative HMI/switch/PLC network with a mirrored-traffic branch to SentinelOT. It reuses the poster equipment images and explicitly labels the flow as illustrative, not live monitoring. Small CSS signal traces animate without a rendering library, video or monitoring API. Pause/Play is keyboard accessible. Reduced-motion preferences disable the animation, and visibility observers pause it offscreen or while the document is hidden.
+
+## Design system
+
+`app/globals.css` starts with design tokens in `:root`: colour (ink, teal, lime, surfaces, lines, on-dark text), a type scale with a 12px minimum, tracking and radius values. Use the tokens instead of new hex values or pixel font sizes. IBM Plex Sans and Mono load through `next/font/local` from `app/fonts/` in `app/layout.tsx`; the CSS reads them through `--sans` and `--mono`. Icons are inline SVG components in `components/Icons.tsx`, sharing one 1.7px stroke style; arrows nudge on hover. Text colours meet WCAG AA contrast on their backgrounds. The lab/planned checklist (`components/StatusPanel.tsx`) restates the Research roadmap from `projectStatus` in `lib/content.ts`; keep both in step.
 
 ## Hardware and motion
 

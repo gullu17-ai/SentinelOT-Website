@@ -2,7 +2,7 @@ import { Arrow, ArrowDown, ArrowLeftRight, ArrowUp } from './Icons';
 
 export default function Architecture() {
   return <section className="section architecture" id="how-it-works"><div className="shell">
-    <div className="section-heading"><div><p className="eyebrow">How it works</p><h2>The SentinelOT<br />system architecture.</h2></div><p>The prototype runs in an isolated virtual lab. A future physical installation would receive a copy from a managed switch or network TAP.</p></div>
+    <div className="section-heading"><div><p className="eyebrow">How it works</p><h2>The SentinelOT <br />system architecture.</h2></div><p>The prototype runs in an isolated virtual lab. A future physical installation would receive a copy from a managed switch or network TAP.</p></div>
     <div className="architecture-diagram">
       <p className="diagram-label">Operational network / existing control path</p>
       <div className="network-pair equipment-row">
@@ -12,7 +12,7 @@ export default function Architecture() {
         <span className="connector" role="img" aria-label="bidirectional control traffic"><ArrowLeftRight size={26} /></span>
         <figure className="equipment-node"><div className="equipment-photo equipment-plc"><img src="/media/architecture/plc-controller.png" alt="Illustrative Siemens S7-1200 controller from the FYP poster, not the current virtual lab controller." width="1000" height="891" loading="lazy" /></div><figcaption><strong>PLC / RTU</strong><span>Process controller</span></figcaption></figure>
       </div>
-      <div className="capture-line"><span aria-hidden="true"><ArrowDown size={34} /></span><p>SPAN / mirrored traffic<br /><strong>Capture connection · Copied packets only</strong></p></div>
+      <div className="capture-line"><span aria-hidden="true"><ArrowDown size={34} /></span><p>SPAN / mirrored traffic <br /><strong>Capture connection · Copied packets only</strong></p></div>
       <div className="poster-appliance">
         <header className="poster-appliance-header"><img src="/media/sentinelot-mark.svg" alt="" width="80" height="60" /><div><h3>SentinelOT Appliance</h3><p>Raspberry Pi 5 · Planned hardware platform</p></div></header>
         <div className="poster-appliance-body">
@@ -20,7 +20,7 @@ export default function Architecture() {
           <div className="poster-modules">
             <div className="poster-discovery-row"><div className="poster-module">Passive Monitoring</div><span role="img" aria-label="then"><Arrow size={22} /></span><div className="poster-module">Asset Discovery</div></div>
             <div className="poster-flow-down" aria-hidden="true"><ArrowDown size={22} /></div>
-            <div className="poster-detection-row"><div className="poster-module">Rule-Based<br />Detection</div><div className="poster-module poster-roadmap">ML Anomaly<br />Detection<span>Roadmap</span></div><div className="poster-module">Offline Vulnerability<br />Assessment</div></div>
+            <div className="poster-detection-row"><div className="poster-module">Rule-Based <br />Detection</div><div className="poster-module poster-roadmap">ML Anomaly <br />Detection<span>Roadmap</span></div><div className="poster-module">Offline Vulnerability <br />Assessment</div></div>
             <div className="poster-flow-down" aria-hidden="true"><ArrowDown size={22} /></div>
             <div className="poster-module poster-reporting">Alerting &amp; Reporting</div>
           </div>

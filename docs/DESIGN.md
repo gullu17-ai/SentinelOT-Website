@@ -20,6 +20,15 @@ An emerging industrial cybersecurity startup speaking to potential customers and
 - Optional 3D is loaded only after a click, with a static illustration by default and a fallback when WebGL is unavailable. Rotation starts paused, is user controlled, and rendering stops while idle or offscreen.
 - No invented portraits. Team names, proposed roles and public emails were explicitly approved in this conversation.
 
+## December 2026 refinement
+
+Approved by the user on 12 December 2026, within the direction above. It changes presentation only; no new claims were added.
+
+- IBM Plex Sans/Mono actually loaded (previously Arial rendered); design tokens for colour and type; 12px minimum text.
+- Home leads with the dashboard gallery directly under the hero; the network animation moved to its own section.
+- Line icons, capability cards, application tiles, local-by-design principles and a lab/planned status checklist break up the repeated numbered-row pattern.
+- Inner pages gain intro asides (key facts, public datasets, team at a glance), a sticky Product section menu, SVG architecture connectors, a roadmap timeline and initials-only team badges.
+
 ## Team and contact
 
 Primary contacts:
