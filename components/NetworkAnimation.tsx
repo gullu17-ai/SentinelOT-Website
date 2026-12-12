@@ -1,7 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
-import { Arrow, Pause, Play } from './Icons';
+import { Pause, Play } from './Icons';
 
 export default function NetworkAnimation() {
   const frame = useRef<HTMLElement>(null);
@@ -40,6 +40,6 @@ export default function NetworkAnimation() {
     </div>
     <div className="network-animation-copy"><div className="network-animation-branch" aria-hidden="true"><span /></div><p>Mirrored traffic <span>Capture only</span></p></div>
     <div className="network-animation-sensor"><img src="/media/sentinelot-mark.svg" alt="" width="60" height="44" /><div><strong>SentinelOT</strong><span>Passive monitoring</span></div></div>
-    <figcaption>Illustrative traffic flow · Not live monitoring<a href="/product/#how-it-works">See how it works <Arrow size={16} /></a></figcaption>
+    <figcaption>Illustrative traffic flow · Not live monitoring</figcaption>
   </figure>;
 }

@@ -39,3 +39,16 @@ export const protocols = [
   { name: 'DNP3', scope: 'Lab traffic and selected public command, restart, communication-gap and replay scenarios.', limit: 'Enumeration and information-gathering scenarios lack reliable signals in the current logs. Product identity remains manual.' },
   { name: 'EtherNet/IP / CIP', scope: 'Lab traffic; selected public controller and session-exhaustion captures.', limit: 'Coverage follows the installed analyzer and decoded services. A physical mode change may produce no network control request.' },
 ];
+// Where the project stands, restated from the Research page. Keep the two in step.
+export const projectStatus: { label: string; detail: string; state: 'lab' | 'planned' }[] = [
+  { label: 'End-to-end lab path', detail: 'Passive capture, discovery, rules, vulnerability matching and dashboard', state: 'lab' },
+  { label: 'Selected public dataset captures', detail: 'Modbus TCP, S7comm, DNP3 and EtherNet/IP parser and rule paths', state: 'lab' },
+  { label: 'Physical SPAN / TAP capture', detail: 'Managed-switch mirror or network TAP on real hardware', state: 'planned' },
+  { label: 'Compact sensor deployment', detail: 'Raspberry Pi interfaces, cooling and capture performance', state: 'planned' },
+  { label: 'Independent field evaluation', detail: 'Longer baselines and representative benign operation', state: 'planned' },
+];
+export const localPrinciples = [
+  { id: 'copy', title: 'Passive', body: 'Reads a copy of traffic from a mirror port or TAP. Never sits in the control path.' },
+  { id: 'local', title: 'Local', body: 'Assets, events and alerts stay on local infrastructure. No cloud connection required.' },
+  { id: 'rules', title: 'Explainable', body: 'Every alert points to a decoded operation and the rule that matched it.' },
+];
