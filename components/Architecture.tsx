@@ -1,4 +1,4 @@
-import { ArrowUp } from './Icons';
+import { Arrow, ArrowDown, ArrowLeftRight, ArrowUp } from './Icons';
 
 export default function Architecture() {
   return <section className="section architecture" id="how-it-works"><div className="shell">
@@ -7,26 +7,26 @@ export default function Architecture() {
       <p className="diagram-label">Operational network / existing control path</p>
       <div className="network-pair equipment-row">
         <figure className="equipment-node"><div className="equipment-photo equipment-hmi"><img src="/media/architecture/hmi-panel.jpg" alt="Illustrative Siemens HMI panel from the FYP poster." width="640" height="359" loading="lazy" /></div><figcaption><strong>HMI / SCADA</strong><span>Operator interface</span></figcaption></figure>
-        <span className="connector" aria-label="bidirectional control traffic">↔</span>
+        <span className="connector" role="img" aria-label="bidirectional control traffic"><ArrowLeftRight size={26} /></span>
         <figure className="equipment-node"><div className="equipment-photo equipment-switch"><img src="/media/architecture/managed-switch.jpg" alt="Illustrative Moxa industrial managed switch from the FYP poster." width="456" height="456" loading="lazy" /></div><figcaption><strong>Managed switch</strong><span>Mirror port / SPAN</span></figcaption></figure>
-        <span className="connector" aria-label="bidirectional control traffic">↔</span>
+        <span className="connector" role="img" aria-label="bidirectional control traffic"><ArrowLeftRight size={26} /></span>
         <figure className="equipment-node"><div className="equipment-photo equipment-plc"><img src="/media/architecture/plc-controller.png" alt="Illustrative Siemens S7-1200 controller from the FYP poster, not the current virtual lab controller." width="1000" height="891" loading="lazy" /></div><figcaption><strong>PLC / RTU</strong><span>Process controller</span></figcaption></figure>
       </div>
-      <div className="capture-line"><span aria-hidden="true">↓</span><p>SPAN / mirrored traffic<br /><strong>Capture connection · Copied packets only</strong></p></div>
+      <div className="capture-line"><span aria-hidden="true"><ArrowDown size={34} /></span><p>SPAN / mirrored traffic<br /><strong>Capture connection · Copied packets only</strong></p></div>
       <div className="poster-appliance">
         <header className="poster-appliance-header"><img src="/media/sentinelot-mark.svg" alt="" width="80" height="60" /><div><h3>SentinelOT Appliance</h3><p>Raspberry Pi 5 · Planned hardware platform</p></div></header>
         <div className="poster-appliance-body">
           <figure className="poster-hardware"><div className="equipment-photo equipment-pi"><img src="/media/architecture/raspberry-pi-case.png" alt="Raspberry Pi case illustration from the FYP poster, representing the planned hardware platform." width="800" height="800" loading="lazy" /></div><figcaption>Hardware Platform</figcaption></figure>
           <div className="poster-modules">
-            <div className="poster-discovery-row"><div className="poster-module">Passive Monitoring</div><span aria-label="then">→</span><div className="poster-module">Asset Discovery</div></div>
-            <div className="poster-flow-down" aria-hidden="true">↓</div>
+            <div className="poster-discovery-row"><div className="poster-module">Passive Monitoring</div><span role="img" aria-label="then"><Arrow size={22} /></span><div className="poster-module">Asset Discovery</div></div>
+            <div className="poster-flow-down" aria-hidden="true"><ArrowDown size={22} /></div>
             <div className="poster-detection-row"><div className="poster-module">Rule-Based<br />Detection</div><div className="poster-module poster-roadmap">ML Anomaly<br />Detection<span>Roadmap</span></div><div className="poster-module">Offline Vulnerability<br />Assessment</div></div>
-            <div className="poster-flow-down" aria-hidden="true">↓</div>
+            <div className="poster-flow-down" aria-hidden="true"><ArrowDown size={22} /></div>
             <div className="poster-module poster-reporting">Alerting &amp; Reporting</div>
           </div>
         </div>
       </div>
-      <div className="poster-dashboard-link"><span aria-hidden="true">↓</span><p>Separate management connection</p></div>
+      <div className="poster-dashboard-link"><span aria-hidden="true"><ArrowDown size={30} /></span><p>Separate management connection</p></div>
       <figure className="poster-dashboard">
         <div className="poster-laptop"><div className="poster-laptop-screen"><img src="/media/asset-inventory-current.jpg" alt="SentinelOT asset inventory dashboard captured from the running prototype on 15 November 2026, with retained lab data and Data Stale status." width="1280" height="720" loading="lazy" /></div><div className="poster-laptop-base" aria-hidden="true" /></div>
         <figcaption><strong>Local Security Dashboard</strong><span>Assets · Protocol events · Alerts · Network map · Vulnerabilities</span><small>Actual prototype screenshot · Retained lab data</small><a href="#platform">Explore dashboard views <ArrowUp size={15} /></a></figcaption>
