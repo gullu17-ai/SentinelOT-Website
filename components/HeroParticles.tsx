@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { Pause, Play } from './Icons';
 
 type Particle = { homeX: number; homeY: number; x: number; y: number; seed: number; lime: boolean; vx: number; vy: number; activity: number };
 
@@ -160,5 +161,5 @@ export default function HeroParticles() {
     };
   }, []);
 
-  return <><canvas ref={canvas} className="hero-particles" aria-hidden="true" /><button type="button" className="hero-effects-toggle" aria-pressed={paused} onClick={() => { const next = !paused; control.current?.(next); setPaused(next); }}>{paused ? 'Play background' : 'Pause background'} <span aria-hidden="true">{paused ? '▷' : 'Ⅱ'}</span></button></>;
+  return <><canvas ref={canvas} className="hero-particles" aria-hidden="true" /><button type="button" className="hero-effects-toggle" aria-pressed={paused} onClick={() => { const next = !paused; control.current?.(next); setPaused(next); }}>{paused ? 'Play background' : 'Pause background'} {paused ? <Play size={14} /> : <Pause size={14} />}</button></>;
 }

@@ -1,6 +1,7 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
 import type { HardwareController } from '@/lib/hardware-scene';
+import { Arrow } from './Icons';
 
 export default function Hardware() {
   const host = useRef<HTMLDivElement>(null);
@@ -26,7 +27,7 @@ export default function Hardware() {
   }
   function useStatic() { controller.current?.dispose(); controller.current = null; setPlaying(false); setStatus('idle'); }
   return <section id="hardware" className="hardware section"><div className="shell hardware-layout">
-    <div className="hardware-copy"><p className="eyebrow">The hardware direction</p><h2>Local intelligence.<br />A smaller footprint.</h2><p>A Raspberry Pi 5–inspired exploration for a future compact sensor. Inspect the concept in 3D, or keep the lightweight static view.</p><span className="square-label">Illustrative concept · Hardware deployment is planned</span><div className="hardware-context"><h3>Designed around separation</h3><p>Copied OT traffic would reach a capture interface, with operator access on a separate management connection. Interfaces, cooling and capture performance still need hardware validation.</p></div><p className="small-copy">Simplified geometry, not exact CAD or a completed appliance. No Raspberry Pi endorsement is implied.</p><a className="text-link" href="/research/#roadmap">See the hardware roadmap →</a></div>
+    <div className="hardware-copy"><p className="eyebrow">The hardware direction</p><h2>Local intelligence.<br />A smaller footprint.</h2><p>A Raspberry Pi 5–inspired exploration for a future compact sensor. Inspect the concept in 3D, or keep the lightweight static view.</p><span className="square-label">Illustrative concept · Hardware deployment is planned</span><div className="hardware-context"><h3>Designed around separation</h3><p>Copied OT traffic would reach a capture interface, with operator access on a separate management connection. Interfaces, cooling and capture performance still need hardware validation.</p></div><p className="small-copy">Simplified geometry, not exact CAD or a completed appliance. No Raspberry Pi endorsement is implied.</p><a className="text-link" href="/research/#roadmap">See the hardware roadmap <Arrow /></a></div>
     <div className="hardware-viewer"><div className="hardware-topline"><span>Sensor concept / Raspberry Pi 5</span><span>{status === 'ready' ? 'Interactive 3D' : 'Static concept'}</span></div>
       <div ref={host} className={`hardware-canvas${status === 'ready' ? ' is-interactive' : ''}`} tabIndex={status === 'ready' ? 0 : -1} role="group" aria-label="Hardware concept. When 3D is enabled: drag to rotate, pinch or scroll to zoom, arrow keys to turn, plus or minus to zoom, R to reset." onKeyDown={event => {
         if (status !== 'ready') return;
@@ -39,7 +40,7 @@ export default function Hardware() {
         if (actions[event.key]) { event.preventDefault(); actions[event.key](); }
       }}>
         {status !== 'ready' && <img className="hardware-static" src="/media/hardware-concept.svg" alt="Illustrative top view of a proposed compact sensor board. Not a photograph of built hardware." width="720" height="440" loading="lazy" />}
-        {status === 'idle' && <div className="hardware-message"><button className="button" onClick={start}>Explore in 3D <span aria-hidden="true">↗</span></button><p>Optional interactive view. Drag, turn and inspect.</p></div>}
+        {status === 'idle' && <div className="hardware-message"><button className="button" onClick={start}>Explore in 3D <Arrow /></button><p>Optional interactive view. Drag, turn and inspect.</p></div>}
         {status === 'loading' && <div className="hardware-message" role="status"><strong>Loading the interactive model…</strong><p>The static illustration remains available.</p></div>}
         {status === 'error' && <div className="hardware-message" role="status"><strong>Showing the static concept.</strong><p>3D is unavailable in this browser. The proposed capture and management paths are described alongside.</p></div>}
       </div>

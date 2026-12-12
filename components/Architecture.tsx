@@ -1,3 +1,5 @@
+import { ArrowUp } from './Icons';
+
 export default function Architecture() {
   return <section className="section architecture" id="how-it-works"><div className="shell">
     <div className="section-heading"><div><p className="eyebrow">How it works</p><h2>The SentinelOT<br />system architecture.</h2></div><p>The prototype runs in an isolated virtual lab. A future physical installation would receive a copy from a managed switch or network TAP.</p></div>
@@ -27,7 +29,7 @@ export default function Architecture() {
       <div className="poster-dashboard-link"><span aria-hidden="true">↓</span><p>Separate management connection</p></div>
       <figure className="poster-dashboard">
         <div className="poster-laptop"><div className="poster-laptop-screen"><img src="/media/asset-inventory-current.jpg" alt="SentinelOT asset inventory dashboard captured from the running prototype on 15 November 2026, with retained lab data and Data Stale status." width="1280" height="720" loading="lazy" /></div><div className="poster-laptop-base" aria-hidden="true" /></div>
-        <figcaption><strong>Local Security Dashboard</strong><span>Assets · Protocol events · Alerts · Network map · Vulnerabilities</span><small>Actual prototype screenshot · Retained lab data</small><a href="#platform">Explore dashboard views <span aria-hidden="true">↑</span></a></figcaption>
+        <figcaption><strong>Local Security Dashboard</strong><span>Assets · Protocol events · Alerts · Network map · Vulnerabilities</span><small>Actual prototype screenshot · Retained lab data</small><a href="#platform">Explore dashboard views <ArrowUp size={15} /></a></figcaption>
       </figure>
     </div>
     <p className="equipment-caption">Equipment illustrations reused from the FYP poster. They show the proposed physical architecture, not a verified deployment or vendor endorsement. A network TAP can provide the copied traffic in place of a switch mirror port.</p>

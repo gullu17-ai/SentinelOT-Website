@@ -38,7 +38,7 @@ export function createHardwareScene(host: HTMLElement, onPlaying: (value: boolea
  }
  function label(text: string, x: number, z: number, width: number, depth: number, y=.205, color='#e7eee2', upside=false) {
   const canvas=document.createElement('canvas');canvas.width=768;canvas.height=128;
-  const ctx=canvas.getContext('2d')!;ctx.fillStyle=color;ctx.font='600 55px "Plex", "IBM Plex Sans", sans-serif';ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,384,64);
+  const ctx=canvas.getContext('2d')!;ctx.fillStyle=color;ctx.font=`600 55px ${getComputedStyle(document.documentElement).getPropertyValue('--font-sans').trim()||'"IBM Plex Sans"'}, sans-serif`;ctx.textAlign='center';ctx.textBaseline='middle';ctx.fillText(text,384,64);
   const texture=new THREE.CanvasTexture(canvas);texture.colorSpace=THREE.SRGBColorSpace;
   const mesh=new THREE.Mesh(new THREE.PlaneGeometry(width,depth),new THREE.MeshBasicMaterial({map:texture,transparent:true,depthWrite:false}));mesh.rotation.x=upside?Math.PI/2:-Math.PI/2;mesh.position.set(x,y,z);board.add(mesh);
  }

@@ -3,6 +3,7 @@ import Link from 'next/link';
 import { usePathname } from 'next/navigation';
 import { useRef, useState } from 'react';
 import { Brand } from './SiteBrand';
+import { Arrow } from './Icons';
 const links = [['Home', '/'], ['Product', '/product/'], ['Research', '/research/'], ['About', '/about/']];
 export default function Navigation() {
   const [open, setOpen] = useState(false);
@@ -15,7 +16,7 @@ export default function Navigation() {
     <button ref={toggle} className="menu-toggle" aria-expanded={open} aria-controls="main-navigation" onClick={() => setOpen(!open)}>{open ? 'Close' : 'Menu'} <span aria-hidden="true">{open ? '−' : '+'}</span></button>
     <nav id="main-navigation" aria-label="Main navigation" className={open ? 'navigation is-open' : 'navigation'}>
       {links.map(([label, href]) => <Link key={href} href={href} aria-current={pathname.replace(/\/$/, '') === href.replace(/\/$/, '') ? 'page' : undefined} onClick={() => setOpen(false)}>{label}</Link>)}
-      <Link href="/about/#contact" className="button small" onClick={() => setOpen(false)}>Get in touch <span aria-hidden="true">↗</span></Link>
+      <Link href="/about/#contact" className="button small" onClick={() => setOpen(false)}>Get in touch <Arrow size={16} /></Link>
     </nav>
   </div></header>;
 }
