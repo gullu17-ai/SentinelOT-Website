@@ -85,7 +85,7 @@ See `docs/ASSET-AND-EVIDENCE-REGISTER.md`. Still needed: a verified demo MP4, po
 
 `lib/content.ts` contains the optional `demoMedia` configuration. Enable it only after supplying all four media/transcript inputs. The player supports native playback controls, captions and transcript; no video is currently advertised as available.
 
-The confirmed public origin is `https://sentinel-ot-website-test.vercel.app`. Canonical URLs, social previews, structured data, project facts and the sitemap use that origin by default. Override `NEXT_PUBLIC_SITE_URL` only when moving to another confirmed domain. Production pages allow indexing; Vercel previews, development and explicit `SENTINELOT_NOINDEX=1` opt out. `robots.txt` has been removed at the owner’s request.
+The confirmed public origin is `https://www.sentinelot.site` (the bare `sentinelot.site` redirects to it). The project's `https://sentinel-ot-website.vercel.app` address redirects permanently to the custom domain in the hosted build. A duplicate Vercel project that served `sentinel-ot-website-test.vercel.app` was deleted on 15 December 2026. Canonical URLs, social previews, structured data, project facts and the sitemap use that origin by default. Override `NEXT_PUBLIC_SITE_URL` only when moving to another confirmed domain. Production pages allow indexing; Vercel previews, development and explicit `SENTINELOT_NOINDEX=1` opt out. `robots.txt` has been removed at the owner’s request.
 
 ## Notes
 

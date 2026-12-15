@@ -8,7 +8,7 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1] / 'out'
 ROUTES = ['/', '/product/', '/research/', '/about/']
-ORIGIN = os.environ.get('NEXT_PUBLIC_SITE_URL', 'https://sentinel-ot-website-test.vercel.app').rstrip('/')
+ORIGIN = os.environ.get('NEXT_PUBLIC_SITE_URL', 'https://www.sentinelot.site').rstrip('/')
 PREVIEW = '--preview' in sys.argv
 class Page(HTMLParser):
     def __init__(self, file):

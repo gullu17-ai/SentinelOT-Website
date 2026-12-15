@@ -24,6 +24,14 @@ const config: NextConfig = {
       ];
     },
   }),
+  // The project's own vercel.app address would otherwise serve a full second copy of the
+  // site. Send it permanently to the custom domain. Preview URLs use other hostnames.
+  // Redirects, like headers, apply only to the hosted build.
+  ...(staticExport ? {} : {
+    async redirects() {
+      return [{ source: '/:path(.*)', has: [{ type: 'host' as const, value: 'sentinel-ot-website.vercel.app' }], destination: 'https://www.sentinelot.site/:path', permanent: true }];
+    },
+  }),
   trailingSlash: true,
   images: { unoptimized: true },
   poweredByHeader: false,

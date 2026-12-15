@@ -1,6 +1,8 @@
 # Search and AI discovery
 
-Confirmed public origin: https://sentinel-ot-website-test.vercel.app
+Confirmed public origin: https://www.sentinelot.site
+
+On 15 December 2026 Google listed both `www.sentinelot.site` and the earlier `sentinel-ot-website-test.vercel.app` address as separate results. That address came from a duplicate Vercel project built from the same repository, with no environment variables, so its pages declared their own vercel.app URL as canonical. The owner deleted the duplicate project; that address now returns 404 and drops out of Google after recrawling. The code's default origin is now the custom domain, so a deployment without `NEXT_PUBLIC_SITE_URL` still declares `https://www.sentinelot.site` as canonical. The hosted build also 308-redirects every path on the real project's `sentinel-ot-website.vercel.app` address to the same path on the custom domain.
 
 ## Verified live blockers before this change
 
@@ -19,7 +21,7 @@ On 21 November 2026, the public homepage returned HTTP 200, but its robots meta 
 ## Owner account steps after deployment
 
 1. Add this exact HTTPS origin as a URL-prefix property in Google Search Console. The supplied Google HTML tag is included through Next.js metadata, and the supplied file is served unchanged at `/googlec43bdcdc12343dec.html`. After deploying, choose HTML tag or HTML file verification and click Verify. Keep the tag and file in place for periodic ownership checks. `GOOGLE_SITE_VERIFICATION` can override the supplied tag; Bing verification still requires a supplied `BING_SITE_VERIFICATION` value. Google Analytics is an alternative verification method and is not installed by this change.
-2. Submit `https://sentinel-ot-website-test.vercel.app/sitemap.xml` in both accounts. Use their URL inspection tools to request indexing of Home, Product, Research and About.
+2. Submit `https://www.sentinelot.site/sitemap.xml` in both accounts. Use their URL inspection tools to request indexing of Home, Product, Research and About.
 3. Check Vercel deployment protection, any CDN firewall and bot controls. Public pages must be reachable by genuine crawlers without login or a challenge. A user-agent-only probe does not verify every crawler IP.
 4. Monitor indexing, crawl errors, actual search impressions and referral traffic. An analytics account is not connected by this implementation; no volumes, rankings or AI mention scores have been measured.
 5. Publish substantive new lab evidence when available. A genuine demonstration, documented protocol scope and referenced research provide more useful material than repeated keywords or fabricated testimonials. Add external project profiles only when supplied and verified.

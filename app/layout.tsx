@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   creator: 'SentinelOT research team',
   publisher: 'SentinelOT',
   alternates: { canonical: '/' },
-  icons: { icon: '/media/sentinelot-mark.svg' },
+  icons: { icon: [{ url: '/favicon.ico', sizes: '48x48' }, { url: '/media/sentinelot-mark.svg', type: 'image/svg+xml' }], apple: '/apple-touch-icon.png' },
   robots: { index: isPublicSite, follow: true, ...(isPublicSite ? { googleBot: { index: true, follow: true, 'max-image-preview': 'large' as const, 'max-snippet': -1, 'max-video-preview': -1 } } : {}) },
   verification: { google: process.env.GOOGLE_SITE_VERIFICATION || 'cw6Ilp5BAVuwBmW5MfqTwkvPQuz6v57l0YkM6uhqROA', other: process.env.BING_SITE_VERIFICATION ? { 'msvalidate.01': process.env.BING_SITE_VERIFICATION } : undefined },
   openGraph: { title: 'SentinelOT | Offline-first OT/ICS Security', siteName: 'SentinelOT', locale: 'en_US', description: 'Passive industrial network monitoring, asset discovery and explainable alerts. A research prototype from FAST NUCES Islamabad.', type: 'website', url: '/', images: [{ url: '/social-preview.png', width: 1200, height: 630, alt: 'SentinelOT. Offline-first visibility for industrial networks. Research prototype.' }] },

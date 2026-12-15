@@ -14,7 +14,7 @@ function config(env) {
 }
 
 const production = config({ NODE_ENV: 'production' });
-assert.equal(production.siteUrl, 'https://sentinel-ot-website-test.vercel.app');
+assert.equal(production.siteUrl, 'https://www.sentinelot.site');
 assert.equal(production.isPublicSite, true);
 assert.equal(config({ NODE_ENV: 'production', VERCEL_ENV: 'production' }).isPublicSite, true);
 assert.equal(config({ NODE_ENV: 'production', VERCEL_ENV: 'preview' }).isPublicSite, false);

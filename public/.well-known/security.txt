@@ -2,6 +2,6 @@ Contact: mailto:i232064@isb.nu.edu.pk
 Contact: mailto:i232069@isb.nu.edu.pk
 Expires: 2027-12-31T23:59:59.000Z
 Preferred-Languages: en
-Canonical: https://sentinelot.org/.well-known/security.txt
-Policy: https://sentinelot.org/trust
-Acknowledgments: https://sentinelot.org/trust
+Canonical: https://www.sentinelot.site/.well-known/security.txt
+Policy: https://www.sentinelot.site/research/#limitations
+Acknowledgments: https://www.sentinelot.site/research/#limitations
