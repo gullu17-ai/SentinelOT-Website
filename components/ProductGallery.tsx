@@ -38,7 +38,7 @@ export default function ProductGallery({ initial = 0 }: { initial?: number }) {
         <div className="window-media">
           {error
             ? <p className="image-message" role="alert">This screenshot could not load. <button className="button small secondary" onClick={() => { setError(false); setLoaded(false); setRetry(retry + 1); }}>Try again</button></p>
-            : <img ref={screenshot} key={`${view.image}-${retry}`} src={view.image} alt={view.alt} width={captureEvidence.width} height={captureEvidence.height} onLoad={() => setLoaded(true)} onError={() => setError(true)} onClick={() => dialog.current?.showModal()} className="zoomable" />}
+            : <img ref={screenshot} key={`${view.image}-${retry}`} src={view.image} alt={view.alt} width={captureEvidence.width} height={captureEvidence.height} onLoad={() => setLoaded(true)} onError={() => setError(true)} onClick={() => dialog.current?.showModal()} className="zoomable" loading="lazy" decoding="async" />}
           {!error && <button className="expand-button" onClick={() => dialog.current?.showModal()}><Expand size={14} /> Enlarge<span className="visually-hidden"> {view.name} screenshot</span></button>}
         </div>
       </div>
@@ -47,7 +47,7 @@ export default function ProductGallery({ initial = 0 }: { initial?: number }) {
     <dialog ref={dialog} className="image-dialog" aria-label={`${view.name} screenshot`} onClick={e => { if (e.target === dialog.current) dialog.current?.close(); }}>
       <div className="dialog-bar"><strong>{view.name}</strong><button className="button small" onClick={() => dialog.current?.close()}>Close</button></div>
       <p>Scroll horizontally on small screens to inspect the original capture.</p>
-      <div className="full-image"><img src={view.image} alt={view.alt} /></div>
+      <div className="full-image"><img src={view.image} alt={view.alt} width={captureEvidence.width} height={captureEvidence.height} loading="lazy" decoding="async" /></div>
     </dialog>
   </div>;
 }
