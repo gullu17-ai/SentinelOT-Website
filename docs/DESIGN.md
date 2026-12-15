@@ -40,3 +40,12 @@ Public-facing roles reflect the user's approved titles. They do not rewrite hist
 ## Publication
 
 All work is local. Do not push to GitHub or publish until the user explicitly requests it.
+
+## Commercial-product redesign (15 December 2026)
+
+Requested by the owner ("more like a commercial product") and built with the Impeccable skill. It replaces the look described above; product truth and every factual claim are unchanged. The current design system is specified in the root [DESIGN.md](../DESIGN.md), with product context in [PRODUCT.md](../PRODUCT.md).
+
+- Geist and Geist Mono replace IBM Plex. White and cool-grey paper, control ink #0b1d24 and one lime accent #9bbd17.
+- Split heroes with real captures in console-window frames; Request a demo (an email to the project lead) is the primary action.
+- Eyebrow labels, the particle hero and equal icon-card grids are removed in favour of hairline lists and tables.
+- One authored motion moment: the home Mirror → Decode → Explain pipeline draws in on scroll. Nothing implies live data.

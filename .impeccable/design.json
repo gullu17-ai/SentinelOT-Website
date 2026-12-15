@@ -1,0 +1,481 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-15T16:43:12.510133+00:00",
+  "title": "Design System: SentinelOT",
+  "extensions": {
+    "colorMeta": {
+      "control-ink": {
+        "role": "primary",
+        "displayName": "Control Ink",
+        "canonical": "#0b1d24",
+        "tonalRamp": [
+          "#1b2b31",
+          "#1f5266",
+          "#2c7491",
+          "#3997bc",
+          "#63b1cf",
+          "#92c8de",
+          "#c0e0ec",
+          "#eff4f6"
+        ]
+      },
+      "signal-lime": {
+        "role": "primary",
+        "displayName": "Signal Lime",
+        "canonical": "#9bbd17",
+        "tonalRamp": [
+          "#303716",
+          "#61760e",
+          "#8aa814",
+          "#b3da1b",
+          "#c8e949",
+          "#d9f080",
+          "#e9f6b6",
+          "#f5f8ed"
+        ]
+      },
+      "signal-lime-ink": {
+        "role": "primary",
+        "displayName": "Signal Lime Ink",
+        "canonical": "#4b6107",
+        "tonalRamp": [
+          "#303814",
+          "#607c09",
+          "#88b00d",
+          "#b1e410",
+          "#c6f141",
+          "#d7f57a",
+          "#e8fab3",
+          "#f5f8ec"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "#ffffff",
+        "tonalRamp": [
+          "#262626",
+          "#424242",
+          "#5e5e5e",
+          "#7a7a7a",
+          "#999999",
+          "#b8b8b8",
+          "#d6d6d6",
+          "#f2f2f2"
+        ]
+      },
+      "paper-soft": {
+        "role": "neutral",
+        "displayName": "Paper Soft",
+        "canonical": "#f6f7f6",
+        "tonalRamp": [
+          "#252725",
+          "#3e463e",
+          "#596459",
+          "#738273",
+          "#939f93",
+          "#b3bcb3",
+          "#d4d9d4",
+          "#f2f3f2"
+        ]
+      },
+      "paper-sunk": {
+        "role": "neutral",
+        "displayName": "Paper Sunk",
+        "canonical": "#eef1ef",
+        "tonalRamp": [
+          "#242826",
+          "#3c4940",
+          "#55675b",
+          "#6f8676",
+          "#8fa396",
+          "#b1bfb5",
+          "#d2dad5",
+          "#f2f3f2"
+        ]
+      },
+      "ink-secondary": {
+        "role": "neutral",
+        "displayName": "Ink Secondary",
+        "canonical": "#3a4c52",
+        "tonalRamp": [
+          "#23282a",
+          "#37484e",
+          "#4e666f",
+          "#65858f",
+          "#88a2aa",
+          "#abbec4",
+          "#cfdadd",
+          "#f1f3f3"
+        ]
+      },
+      "ink-muted": {
+        "role": "neutral",
+        "displayName": "Ink Muted",
+        "canonical": "#5a6a6f",
+        "tonalRamp": [
+          "#242728",
+          "#3b4649",
+          "#546468",
+          "#6e8187",
+          "#8e9fa4",
+          "#b0bcbf",
+          "#d2d8da",
+          "#f2f3f3"
+        ]
+      },
+      "hairline": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "#e2e7e5",
+        "tonalRamp": [
+          "#242827",
+          "#3c4944",
+          "#556760",
+          "#6f867d",
+          "#8fa39b",
+          "#b1beb9",
+          "#d2dad7",
+          "#f2f3f2"
+        ]
+      },
+      "hairline-strong": {
+        "role": "neutral",
+        "displayName": "Hairline Strong",
+        "canonical": "#cbd4d1",
+        "tonalRamp": [
+          "#242827",
+          "#3c4944",
+          "#556761",
+          "#6f867e",
+          "#8fa39c",
+          "#b1beba",
+          "#d2dad7",
+          "#f2f3f2"
+        ]
+      },
+      "night-shift": {
+        "role": "neutral",
+        "displayName": "Night Shift",
+        "canonical": "#07181e",
+        "tonalRamp": [
+          "#192d33",
+          "#19566c",
+          "#247a99",
+          "#2e9fc6",
+          "#5ab7d8",
+          "#8bcde4",
+          "#bde2f0",
+          "#eef4f7"
+        ]
+      },
+      "night-shift-raised": {
+        "role": "neutral",
+        "displayName": "Night Shift Raised",
+        "canonical": "#0f262d",
+        "tonalRamp": [
+          "#1c2c31",
+          "#215463",
+          "#2f788e",
+          "#3d9bb8",
+          "#66b4cc",
+          "#94cbdb",
+          "#c2e1eb",
+          "#eff4f6"
+        ]
+      },
+      "night-text": {
+        "role": "neutral",
+        "displayName": "Night Text",
+        "canonical": "#ecf2ef",
+        "tonalRamp": [
+          "#222a26",
+          "#364f42",
+          "#4d705e",
+          "#63917a",
+          "#86ac99",
+          "#aac5b8",
+          "#cfded6",
+          "#f1f4f2"
+        ]
+      },
+      "night-text-secondary": {
+        "role": "neutral",
+        "displayName": "Night Text Secondary",
+        "canonical": "#a8bbb5",
+        "tonalRamp": [
+          "#242927",
+          "#3a4a45",
+          "#536a63",
+          "#6b8980",
+          "#8ca69e",
+          "#afc0bb",
+          "#d1dbd8",
+          "#f1f3f3"
+        ]
+      },
+      "night-hairline": {
+        "role": "neutral",
+        "displayName": "Night Hairline",
+        "canonical": "#23393f",
+        "tonalRamp": [
+          "#202a2c",
+          "#2f4d55",
+          "#436e79",
+          "#578e9d",
+          "#7caab6",
+          "#a3c3cc",
+          "#cbdde2",
+          "#f0f3f4"
+        ]
+      },
+      "signal-lime-wash": {
+        "role": "primary",
+        "displayName": "Signal Lime Wash",
+        "canonical": "#eef5d6",
+        "tonalRamp": [
+          "#2d3319",
+          "#586b1a",
+          "#7e9825",
+          "#a3c530",
+          "#bbd75b",
+          "#cfe38c",
+          "#e4efbd",
+          "#f5f7ee"
+        ]
+      },
+      "stale-amber": {
+        "role": "neutral",
+        "displayName": "Stale Amber",
+        "canonical": "#c78a0c",
+        "tonalRamp": [
+          "#392d14",
+          "#7d5708",
+          "#b27b0b",
+          "#e7a00e",
+          "#f3b83f",
+          "#f7ce78",
+          "#fae3b2",
+          "#f8f4ec"
+        ]
+      },
+      "control-ink-hover": {
+        "role": "primary",
+        "displayName": "Control Ink Hover",
+        "canonical": "#17323b",
+        "tonalRamp": [
+          "#1d2b2f",
+          "#25515f",
+          "#357388",
+          "#4595b0",
+          "#6cafc6",
+          "#98c7d7",
+          "#c4dfe8",
+          "#eff4f5"
+        ]
+      },
+      "signal-lime-hover": {
+        "role": "primary",
+        "displayName": "Signal Lime Hover",
+        "canonical": "#adcf26",
+        "tonalRamp": [
+          "#2f3518",
+          "#5e7015",
+          "#859f1d",
+          "#adcf26",
+          "#c3df53",
+          "#d5e986",
+          "#e7f2ba",
+          "#f5f7ed"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Inner-page H1s and the 404."
+      },
+      "headline": {
+        "displayName": "Headline",
+        "purpose": "Section H2s."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Capability, team and evidence H3s."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text."
+      },
+      "body-small": {
+        "displayName": "Body Small",
+        "purpose": "Supporting text, table cells, step descriptions."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "Captions, window bars, chips, footer headings."
+      },
+      "data-mono": {
+        "displayName": "Data Mono",
+        "purpose": "Protocol names, window paths, protocol table names only."
+      },
+      "display-hero": {
+        "displayName": "Display Hero",
+        "purpose": "Split-hero H1s on Home and Product."
+      },
+      "wordmark": {
+        "displayName": "Wordmark",
+        "purpose": "SentinelOT beside the monogram in header and footer."
+      }
+    },
+    "shadows": [
+      {
+        "name": "frame",
+        "value": "0 1px 2px #0b1d240f, 0 28px 56px -28px #0b1d2445, 0 12px 24px -16px #0b1d241f",
+        "purpose": "Console windows only."
+      },
+      {
+        "name": "soft",
+        "value": "0 1px 2px #0b1d240d, 0 8px 20px -12px #0b1d2426",
+        "purpose": "Selected tab, Enlarge button, mobile menu sheet."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out",
+        "value": "cubic-bezier(.16, 1, .3, 1)",
+        "purpose": "All arrivals and state changes."
+      },
+      {
+        "name": "hero-settle",
+        "value": "1.1s, 150ms delay; translateY 18px, scale .985, blur 6px to none",
+        "purpose": "Hero console window on load."
+      },
+      {
+        "name": "view-in",
+        "value": "450ms; opacity, blur 6px, scale .992",
+        "purpose": "Product tour screenshot change."
+      },
+      {
+        "name": "pipeline",
+        "value": "line 1.2s; steps .7s, 260ms stagger",
+        "purpose": "Home pipeline, the authored moment."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "lg",
+        "value": "1080px"
+      },
+      {
+        "name": "md",
+        "value": "860px"
+      },
+      {
+        "name": "sm",
+        "value": "560px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Main action on light grounds; Request a demo.",
+      "html": "<a class=\"ds-btn\" href=\"#\">Request a demo <svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"><path d=\"M4 12h15M13 6l6 6-6 6\"/></svg></a>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;gap:8px;height:46px;padding:0 20px;border-radius:8px;border:1px solid #0b1d24;background:#0b1d24;color:#fff;font:600 15px Geist,system-ui,sans-serif;text-decoration:none;transition:background .2s cubic-bezier(.16,1,.3,1)}.ds-btn:hover{background:#17323b;border-color:#17323b}.ds-btn:active{transform:translateY(1px)}.ds-btn:focus-visible{outline:2px solid #4b6107;outline-offset:3px}.ds-btn svg{transition:transform .25s cubic-bezier(.16,1,.3,1)}.ds-btn:hover svg{transform:translateX(3px)}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Second action beside a primary; See the product, Download brief.",
+      "html": "<a class=\"ds-btn-2\" href=\"#\">See the product</a>",
+      "css": ".ds-btn-2{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:8px;border:1px solid #cbd4d1;background:#fff;color:#0b1d24;font:600 15px Geist,system-ui,sans-serif;text-decoration:none;transition:background .2s,border-color .2s}.ds-btn-2:hover{background:#f6f7f6;border-color:#3a4c52}.ds-btn-2:focus-visible{outline:2px solid #4b6107;outline-offset:3px}"
+    },
+    {
+      "name": "Night Primary Button",
+      "kind": "button",
+      "refersTo": "button-on-night",
+      "description": "Main action inside a night band or the CTA panel.",
+      "html": "<div class=\"ds-night\"><a class=\"ds-btn-n\" href=\"#\">Request a demo</a></div>",
+      "css": ".ds-night{background:#07181e;padding:24px;border-radius:18px}.ds-btn-n{display:inline-flex;align-items:center;height:46px;padding:0 20px;border-radius:8px;background:#9bbd17;color:#0b1d24;font:600 15px Geist,system-ui,sans-serif;text-decoration:none}.ds-btn-n:hover{background:#adcf26}.ds-btn-n:focus-visible{outline:2px solid #eef5d6;outline-offset:3px}"
+    },
+    {
+      "name": "Console Window",
+      "kind": "custom",
+      "refersTo": "window-frame",
+      "description": "Signature frame for every real product capture.",
+      "html": "<figure class=\"ds-win\"><div class=\"ds-win-bar\"><span class=\"ds-mono\">sentinelot / overview</span><span class=\"ds-stale\">Retained lab data</span></div><div class=\"ds-win-body\"></div><figcaption class=\"ds-cap\">The running prototype, 15 December 2026.</figcaption></figure>",
+      "css": ".ds-win{margin:0;max-width:520px;font-family:Geist,system-ui,sans-serif}.ds-win-bar{display:flex;align-items:center;height:38px;padding:0 14px;background:#f6f7f6;border:1px solid #cbd4d1;border-bottom-color:#e2e7e5;border-radius:12px 12px 0 0;font-size:13px;color:#5a6a6f}.ds-mono{font-family:'Geist Mono',ui-monospace,monospace;color:#3a4c52}.ds-stale{margin-left:auto;display:inline-flex;align-items:center;gap:6px}.ds-stale:before{content:'';width:7px;height:7px;border-radius:50%;background:#c78a0c}.ds-win-body{aspect-ratio:16/9;border:1px solid #cbd4d1;border-top:0;border-radius:0 0 12px 12px;background:#fff;box-shadow:0 1px 2px #0b1d240f,0 28px 56px -28px #0b1d2445,0 12px 24px -16px #0b1d241f}.ds-cap{margin-top:14px;font-size:13px;color:#5a6a6f}"
+    },
+    {
+      "name": "Status Chips",
+      "kind": "chip",
+      "refersTo": "status-chip-lab",
+      "description": "Lab versus planned state in status panels.",
+      "html": "<span class=\"ds-chip ds-lab\">In the lab</span> <span class=\"ds-chip ds-plan\">Planned</span>",
+      "css": ".ds-chip{display:inline-block;padding:3px 9px;border-radius:999px;font:600 13px Geist,system-ui,sans-serif}.ds-lab{background:#eef5d6;color:#4b6107}.ds-plan{background:#eef1ef;color:#3a4c52}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Sticky header with three links and the demo action.",
+      "html": "<header class=\"ds-nav\"><strong class=\"ds-brand\">Sentinel<span>OT</span></strong><nav><a href=\"#\" aria-current=\"page\">Product</a><a href=\"#\">Research</a><a href=\"#\">About</a><a class=\"ds-nav-cta\" href=\"#\">Request a demo</a></nav></header>",
+      "css": ".ds-nav{display:flex;align-items:center;height:68px;padding:0 24px;border-bottom:1px solid #e2e7e5;background:#fff;font-family:Geist,system-ui,sans-serif}.ds-brand{margin-right:auto;font-size:19px;letter-spacing:-.025em;color:#0b1d24}.ds-brand span{color:#4b6107}.ds-nav nav{display:flex;align-items:center;gap:4px}.ds-nav a{padding:8px 12px;border-radius:8px;font-size:15px;font-weight:500;color:#3a4c52;text-decoration:none}.ds-nav a:hover{background:#f6f7f6;color:#0b1d24}.ds-nav a[aria-current=page]{color:#0b1d24;font-weight:600}.ds-nav .ds-nav-cta{margin-left:12px;background:#0b1d24;color:#fff;font-weight:600;font-size:13px;height:38px;display:inline-flex;align-items:center}.ds-nav .ds-nav-cta:hover{background:#17323b;color:#fff}.ds-nav a:focus-visible{outline:2px solid #4b6107;outline-offset:3px}"
+    },
+    {
+      "name": "Pipeline Steps",
+      "kind": "custom",
+      "refersTo": "pipeline",
+      "description": "Mirror, Decode, Explain on the night band; the home page motion moment.",
+      "html": "<ol class=\"ds-pipe\"><li><span>1</span><b>Mirror</b></li><li><span>2</span><b>Decode</b></li><li><span>3</span><b>Explain</b></li></ol>",
+      "css": ".ds-pipe{display:grid;grid-template-columns:repeat(3,1fr);margin:0;padding:24px;list-style:none;background:#07181e;border-top:1px solid #9bbd17;font-family:Geist,system-ui,sans-serif;border-radius:12px}.ds-pipe li{display:flex;flex-direction:column;gap:12px;color:#fff}.ds-pipe span{display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;background:#9bbd17;color:#0b1d24;font-size:13px;font-weight:600}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Evidence Console",
+    "overview": "SentinelOT looks like a serious industrial security vendor that happens to show its working. The real product leads: every hero and tour slot holds an actual capture of the running prototype, framed as a console window, never a mock-up. Around it, the page is calm daylight paper with control-room ink, so the screenshots and the facts carry the weight. The reference pair is category credibility (Dragos, Nozomi) finished with Linear/Vercel-grade restraint.\n\nHonesty is part of the look rather than small print. Status is shown, not hidden: a lime dot beside \"Research prototype\" in the hero, \"Retained lab data\" in every window bar, a lab/planned checklist dated \"As of\". Copy states exactly what the system does (an alert traces to \"the decoded operation and the rule that matched\") and nothing it has not done.\n\nRejected: the gradient-blob SaaS template, the hooded-hacker or matrix-green cliché, and invented social proof (logos, testimonials, metrics, certifications).",
+    "keyCharacteristics": [
+      "Real captures in window frames lead every persuasive surface.",
+      "White and cool-grey paper, one deep night band per page at most, one lime accent.",
+      "Hairline structure (1px rules, lists, tables) instead of icon-card grids.",
+      "Geist throughout; Geist Mono only for protocol names, addresses and measurements.",
+      "One authored motion moment per page; everything else is quiet."
+    ],
+    "rules": [
+      {
+        "name": "The One Signal Rule",
+        "body": "Lime marks status and the single main action; if two lime things compete in one viewport, one of them is wrong.",
+        "section": "colors"
+      },
+      {
+        "name": "The No Fake Live Rule",
+        "body": "Nothing pulses, ticks or counts up. The captures are retained lab data, and motion must never imply live telemetry.",
+        "section": "colors"
+      },
+      {
+        "name": "The Objects Only Rule",
+        "body": "Cards, panels and lists get a hairline border, not a shadow.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "**Do** lead persuasive sections with a real capture in a console window, captioned with its date and data status.",
+      "**Do** keep the prototype status visible in the first viewport of Home and in every status panel.",
+      "**Do** use hairline lists, tables and two-column grids for features and facts.",
+      "**Do** keep Geist Mono for protocol names, paths and measurements only.",
+      "**Do** respect `prefers-reduced-motion`; every animation must have a visible static end state."
+    ],
+    "donts": [
+      "**Don't** put eyebrow or kicker labels above headings.",
+      "**Don't** use gradient text, glassmorphism, or a coloured bar down one side of a box.",
+      "**Don't** build same-size icon-card grids as page structure.",
+      "**Don't** add counters, pulsing dots, tickers or anything that implies live data.",
+      "**Don't** invent customers, logos, testimonials, pricing, certifications, performance figures or team photos.",
+      "**Don't** use Signal Lime (#9bbd17) as text on white."
+    ]
+  }
+}

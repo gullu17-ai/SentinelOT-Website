@@ -10,3 +10,10 @@ tmp/
 .codex/
 .gemini/
 .openai/
+
+# Local agent tooling and Impeccable session artifacts (the design system itself, DESIGN.md and .impeccable/design.json, is tracked)
+.claude/
+.impeccable/config.local.json
+.impeccable/review/
+.impeccable/mocks/
+.impeccable/questions/

@@ -13,6 +13,9 @@ export const team = [
   { name: 'Muhammad Abdullah', role: 'Project Lead & OT Security', email: 'i232064@isb.nu.edu.pk', primary: true },
   { name: 'Usman Khan', role: 'Platform & Dashboard Development', email: 'i232069@isb.nu.edu.pk', primary: true },
 ];
+// Request a demo is an email to the project lead; the site sends nothing itself.
+export const demoEmail = team[0].email;
+export const demoHref = `mailto:${demoEmail}?subject=${encodeURIComponent('SentinelOT demo request')}`;
 export const capabilities = [
   { id: 'monitoring', title: 'Passive monitoring', benefit: 'Observe without getting in the way.', summary: 'Inspect a copy of HMI and PLC communications, without becoming part of the control path.', detail: 'A switch mirror port or network TAP feeds copied traffic to the sensor. Normal monitoring is passive; SentinelOT does not block control commands.' },
   { id: 'discovery', title: 'Asset discovery', benefit: 'Know what’s communicating.', summary: 'Find observed endpoints, their protocols and inferred roles in one local inventory.', detail: 'Discovery uses observed endpoints, server ports and communication direction. Silent devices may remain unseen, and an inferred role is not a verified device identity.' },
