@@ -28,7 +28,7 @@ export default function Home() {
             <div className="window-bar"><span className="mono">sentinelot / overview</span><span className="window-state">Retained lab data</span></div>
             <img src={overview.image} alt={overview.alt} width={captureEvidence.width} height={captureEvidence.height} fetchPriority="high" />
           </div>
-          <figcaption className="window-caption">The running prototype, {captureEvidence.date}. Lab devices were offline, so the counts shown are retained data marked stale.</figcaption>
+          <figcaption className="window-caption">The running prototype, {captureEvidence.date}. Lab devices were offline, so the counts shown are retained data marked stale. <a href="#tour-title">See all seven views</a></figcaption>
         </figure>
       </div>
       <div className="protocol-row" aria-label="Industrial protocols in scope">
@@ -71,7 +71,7 @@ export default function Home() {
           <div>
             <div className="section-head stacked">
               <h2 id="how-title">It reads a copy. The control path never notices.</h2>
-              <p>A managed-switch mirror port or a network TAP hands SentinelOT a copy of the traffic between HMI and PLC. It is not inline and does not block commands.</p>
+              <p>A managed-switch mirror port (SPAN), or a network TAP, a small device that copies traffic off a cable, hands SentinelOT a copy of what passes between HMI and PLC. It is not inline and does not block commands.</p>
             </div>
           </div>
           <NetworkAnimation />

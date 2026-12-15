@@ -13,6 +13,8 @@ export function Play(props: IconProps) { return <Icon {...props}><path d="M8 5.5
 export function Pause(props: IconProps) { return <Icon {...props}><path d="M9 5v14M15 5v14" /></Icon>; }
 export function ArrowDown(props: IconProps) { return <Icon {...props}><path d="M12 4v15M6 13l6 6 6-6" /></Icon>; }
 export function ArrowLeftRight(props: IconProps) { return <Icon {...props}><path d="M3.5 12h17M7.5 8l-4 4 4 4M16.5 8l4 4-4 4" /></Icon>; }
+export function Menu(props: IconProps) { return <Icon {...props}><path d="M4 7h16M4 12h16M4 17h16" /></Icon>; }
+export function Close(props: IconProps) { return <Icon {...props}><path d="M6 6l12 12M18 6 6 18" /></Icon>; }
 export function Check(props: IconProps) { return <Icon {...props}><path d="m5 12.5 4.5 4.5L19 7.5" /></Icon>; }
 export function Clock(props: IconProps) { return <Icon {...props}><circle cx="12" cy="12" r="8.5" /><path d="M12 7.5V12l3 2" /></Icon>; }
 export function Lock(props: IconProps) { return <Icon {...props}><rect x="5" y="10.5" width="14" height="10" rx="2" /><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3" /></Icon>; }

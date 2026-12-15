@@ -1,7 +1,8 @@
 import Link from 'next/link';
 import { Brand } from './SiteBrand';
 import { Arrow, ArrowUp, Download } from './Icons';
-import { demoHref, lastUpdated } from '@/lib/content';
+import { demoEmail, demoHref, lastUpdated } from '@/lib/content';
+import CopyEmail from './CopyEmail';
 export { Arrow };
 
 const briefHref = '/downloads/sentinelot-product-brief.pdf';
@@ -24,6 +25,10 @@ export function ContactBand() {
         <p>A walkthrough of passive capture, asset discovery and an alert traced to the decoded operation and the rule that matched.</p>
       </div>
       <div className="hero-actions"><DemoLink tone="deep" /><BriefLink tone="deep" /></div>
+      <div className="cta-address">
+        <p>Or write to <a href={demoHref}>{demoEmail}</a></p>
+        <CopyEmail email={demoEmail} tone="deep" />
+      </div>
       <p className="small-copy">Request a demo opens your email app with a message to the project lead. This website does not collect or send messages.</p>
     </div>
   </div></section>;

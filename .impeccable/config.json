@@ -5,5 +5,23 @@
       "maxFindings": 5,
       "maxChars": 8000
     }
+  },
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "overused-font",
+        "value": "geist",
+        "createdAt": "2026-12-15T17:08:58.031Z",
+        "reason": "agent decided: Geist is the chosen face in the direction contract (.impeccable/surfaces/app-page-tsx.md) and DESIGN.md"
+      },
+      {
+        "rule": "overused-font",
+        "value": "geist sans",
+        "createdAt": "2026-12-15T17:13:50.365Z",
+        "reason": "agent decided: Geist is the chosen face in the direction contract (.impeccable/surfaces/app-page-tsx.md) and DESIGN.md"
+      }
+    ]
   }
 }
