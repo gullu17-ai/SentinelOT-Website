@@ -61,7 +61,7 @@ def page_header(number):
     rule(85)
     rule(791)
     text(44,805,'RESEARCH PROTOTYPE  /  FAST NUCES ISLAMABAD',7,'Body',MUTED)
-    text(472,805,f'NOV 2026  /  {number:02d}',7,'Body',MUTED)
+    text(472,805,f'DEC 2026  /  {number:02d}',7,'Body',MUTED)
 
 page_header(1)
 text(44,110,'See what’s happening',30,'Bold')
@@ -72,7 +72,7 @@ rect(44,294,507,310,SAGE)
 image=ImageReader(str(ROOT/'public/media/asset-inventory-current.jpg'))
 iw,ih=image.getSize()
 c.drawImage(image,54,H-306-487*ih/iw,width=487,height=487*ih/iw,mask='auto')
-text(54,586,'Captured 15 Nov 2026 / Retained lab data / Data Stale status preserved',7,color=MUTED)
+text(54,586,'Captured 15 Dec 2026 / Retained lab data from 11 Dec / Stale status preserved',7,color=MUTED)
 text(44,620,'A local workflow for industrial visibility.',18,'Bold')
 rows=[
 ('01','Passive monitoring','Inspect copied HMI and PLC traffic without sitting inline.'),
