@@ -10,7 +10,7 @@ On 21 November 2026, the public homepage returned HTTP 200, but its robots meta 
 
 ## Implementation
 
-- Removed the generated robots.txt route as requested. A normal 404 for this file is expected; do not replace it with a blanket denial in hosting settings.
+- robots.txt was removed in November at the owner's request and restored on 15 December 2026, also at the owner's request. `app/robots.ts` allows all crawling and lists the sitemap on public production; previews and development disallow everything. Do not add a blanket denial in hosting settings.
 - Production pages permit indexing and following. Vercel preview deployments, local development and `SENTINELOT_NOINDEX=1` retain noindex. These policies are independent of whether a public URL environment variable happens to be set.
 - The confirmed Vercel address is the default for canonical URLs, social previews, sitemap entries and structured entity IDs. `NEXT_PUBLIC_SITE_URL` supports a future domain move.
 - Four canonical pages provide meaningful titles, descriptions and server-rendered content. The product name, research status, university context, capabilities and limitations are stated explicitly.
@@ -38,4 +38,4 @@ Google states that its normal SEO practices apply to AI Overviews and AI Mode, w
 
 ## Verification
 
-`node scripts/verify-indexing.cjs` checks production, preview, development and explicit opt-out policies, domain overrides and invalid configuration. After a static export, `python3 scripts/verify-export.py` verifies the four public pages, canonical origin, metadata, parseable structured data, agreement between visible FAQs and markup, linked assets, sitemap and absence of robots.txt. `--preview` checks an intentionally noindex preview export.
+`node scripts/verify-indexing.cjs` checks production, preview, development and explicit opt-out policies, domain overrides and invalid configuration. After a static export, `python3 scripts/verify-export.py` verifies the four public pages, canonical origin, metadata, parseable structured data, agreement between visible FAQs and markup, linked assets, sitemap and robots.txt. `--preview` checks an intentionally noindex preview export.

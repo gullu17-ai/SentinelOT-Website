@@ -82,7 +82,12 @@ tree=ET.parse(ROOT/'sitemap.xml')
 urls={el.text for el in tree.iter() if el.tag.endswith('}loc')}
 if len(urls)!=4: errors.append('Sitemap must contain four public pages')
 if urls != {ORIGIN + route for route in ROUTES}: errors.append('Sitemap points to an unexpected origin')
-if (ROOT / 'robots.txt').exists(): errors.append('robots.txt should be removed as requested')
+robots = ROOT / 'robots.txt'
+if not robots.exists(): errors.append('robots.txt is missing')
+else:
+    text = robots.read_text()
+    if 'Disallow: /' in text and not PREVIEW: errors.append('robots.txt blocks a public export')
+    if not PREVIEW and f'Sitemap: {ORIGIN}/sitemap.xml' not in text: errors.append('robots.txt does not list the sitemap')
 facts = ROOT / 'llms.txt'
 if not facts.is_file() or ORIGIN + '/research/' not in facts.read_text(): errors.append('Missing or incorrectly linked plain-text project facts')
 if errors:
