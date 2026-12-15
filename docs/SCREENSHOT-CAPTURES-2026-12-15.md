@@ -25,4 +25,4 @@ The PLC (10.10.10.10) and HMI (10.10.10.20) VMs were powered off. The dashboard 
 - The vulnerability view reports a stale or incomplete local database and shows candidate CVEs and identity gaps; matching does not establish exploitability.
 - The OT Readiness view is passive-monitoring readiness evidence, not a compliance certification.
 - These images replace the 15 November 2026 captures under the same file names, and add the Overview and OT Readiness views.
-- The two-page product brief (`public/downloads/sentinelot-product-brief.pdf`) now embeds the 15 December asset-inventory capture. The demo still uses the gallery’s alert image and shared capture caption.
+- The two-page product brief (`public/downloads/sentinelot-product-brief.pdf`) embeds the 15 December Overview capture (asset-inventory until the 15 December redesign). The demo still uses the gallery’s alert image and shared capture caption.

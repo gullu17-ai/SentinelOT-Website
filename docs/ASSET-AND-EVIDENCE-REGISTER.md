@@ -44,7 +44,7 @@ The user requested mouse-controlled 3D Raspberry Pi 5 hardware and animation. Th
 - `public/media/hardware-concept.svg` is a code-authored illustrative static fallback for the existing hardware concept, not a photograph or evidence of deployment.
 - The photograph remains in the source asset collection but is no longer displayed in the redesigned pages.
 - The user approved the three names, roles and emails in `lib/content.ts`; Abdullah and Usman are primary contacts. These public-facing roles do not amend historical contribution records in the monitoring project.
-- The two-page product brief uses the genuine current asset-inventory capture and user-approved contact details. Its source is `scripts/generate-brief.py`.
+- The two-page product brief uses the genuine current Overview capture (retained lab data, captioned as stale) and user-approved contact details, in the site's design system. Its source is `scripts/generate-brief.py`.
 - No generated concept image is used as project evidence. Image generation previews timed out before implementation; the delivered website is implemented directly in Next.js.
 
 ## Current screenshot capture — 15 November 2026

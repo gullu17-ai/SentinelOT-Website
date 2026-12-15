@@ -71,13 +71,14 @@ CSS uses short opacity/transform transitions with no ongoing decorative animatio
 
 ## Product brief
 
-The ready-to-download PDF is included under `public/downloads/`. Its editable generation source is `scripts/generate-brief.py`. Regeneration requires Python with ReportLab, the DejaVu Sans font files under `/usr/share/fonts/truetype/dejavu/`, and the included genuine screenshot:
+The ready-to-download PDF is included under `public/downloads/`. Its editable generation source is `scripts/generate-brief.py`. It uses the site's design system (see `DESIGN.md`): the Geist fonts are instanced from `app/fonts/` at build time, and the page shows the genuine Overview capture. Regeneration requires Python with ReportLab, fontTools and brotli:
 
 ```sh
-python3 scripts/generate-brief.py
+python3 -m venv .venv-brief && .venv-brief/bin/pip install reportlab fonttools brotli
+.venv-brief/bin/python scripts/generate-brief.py
 ```
 
-The bundled Codex Python runtime contains ReportLab on this computer.
+Its copy mirrors `lib/content.ts`; update both together.
 
 ## Remaining media and production configuration
 

@@ -17,3 +17,6 @@ tmp/
 .impeccable/review/
 .impeccable/mocks/
 .impeccable/questions/
+
+# Local virtualenvs (e.g. for scripts/generate-brief.py)
+.venv*/
