@@ -26,9 +26,9 @@ Last updated: ${lastUpdated.iso}
 The four in-scope protocols are Modbus TCP, Siemens S7comm, DNP3 and EtherNet/IP/CIP. Scope does not imply every protocol operation is supported. The current product is a research prototype, not a production-ready deployment. Raspberry Pi hardware deployment and machine-learning anomaly detection remain roadmap items. Intended industrial applications are not verified customer deployments.
 
 ## Evidence
-- [Dashboard views](${siteUrl}/product/#platform): Captured screenshots of the running prototype.
+- [Dashboard views](${siteUrl}/product/#platform): Captured screenshots of the running prototype: overview, assets, events, alerts, network map, vulnerabilities and OT readiness.
 - [Product brief](${siteUrl}/downloads/sentinelot-product-brief.pdf): Two-page PDF summary.
 
-Dashboard screenshots are genuine captures of retained lab data from 15 November 2026, with Data Stale status preserved. A demonstration recording has not yet been supplied. Automated test coverage and selected public dataset scenarios do not establish real-world detection effectiveness.
+Dashboard screenshots are genuine captures taken on 15 December 2026 of retained lab data last updated 11 December 2026, with the stale telemetry status preserved. A demonstration recording has not yet been supplied. Automated test coverage and selected public dataset scenarios do not establish real-world detection effectiveness.
 `, { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });
 }

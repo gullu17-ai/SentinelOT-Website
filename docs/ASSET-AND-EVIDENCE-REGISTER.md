@@ -55,6 +55,10 @@ The interface reported Data Stale. Records inside the screenshots are retained l
 
 The gallery, homepage, demo still and product brief now consume these captures. The older PNGs remain in the source asset collection but are not displayed. See `docs/SCREENSHOT-CAPTURES-2026-11-15.md` for paths, source views and SHA-256 hashes.
 
+## Current screenshot capture — 15 December 2026
+
+Seven unedited 1280 × 720 JPEG captures from the running local dashboard (`sentinelot_POC` `main` at `be21604`) replace the 15 November set under the same file names and add Security Overview and OT Readiness. The PLC and HMI VMs were off, so the interface reported Monitoring degraded and STALE telemetry, with retained data ending 11 December 2026. Labels, counts and dates are preserved as rendered. Captions distinguish the capture date from the data date. The product brief PDF has not been regenerated and still embeds the November capture. See `docs/SCREENSHOT-CAPTURES-2026-12-15.md` for capture conditions and SHA-256 hashes.
+
 ## Poster equipment illustrations — 15 November 2026
 
 At the user's request, How it works now reuses the four existing FYP poster equipment assets. Files were copied unchanged from `/home/kali/Desktop/sentinelot_POC/output/pdf/poster-source/assets/` into `public/media/architecture/`:

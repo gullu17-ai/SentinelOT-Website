@@ -28,7 +28,7 @@ export default function Architecture() {
       </div>
       <div className="poster-dashboard-link"><span aria-hidden="true"><ArrowDown size={30} /></span><p>Separate management connection</p></div>
       <figure className="poster-dashboard">
-        <div className="poster-laptop"><div className="poster-laptop-screen"><img src="/media/asset-inventory-current.jpg" alt="SentinelOT asset inventory dashboard captured from the running prototype on 15 November 2026, with retained lab data and Data Stale status." width="1280" height="720" loading="lazy" /></div><div className="poster-laptop-base" aria-hidden="true" /></div>
+        <div className="poster-laptop"><div className="poster-laptop-screen"><img src="/media/asset-inventory-current.jpg" alt="SentinelOT asset inventory dashboard captured from the running prototype on 15 December 2026, with retained lab data and stale status." width="1280" height="720" loading="lazy" /></div><div className="poster-laptop-base" aria-hidden="true" /></div>
         <figcaption><strong>Local Security Dashboard</strong><span>Assets · Protocol events · Alerts · Network map · Vulnerabilities</span><small>Actual prototype screenshot · Retained lab data</small><a href="#platform">Explore dashboard views <ArrowUp size={15} /></a></figcaption>
       </figure>
     </div>

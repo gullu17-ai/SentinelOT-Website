@@ -22,7 +22,7 @@ export default function Home() {
         <p className="hero-subtitle">Offline-first OT monitoring. Local data. Explainable alerts.</p>
         <div className="hero-actions"><Link className="button" href="/product/">Explore the Platform <Arrow /></Link><BriefLink /></div>
       </div>
-      <div className="product-stage"><div className="stage-label"><span>Inside SentinelOT</span><span>Current interface · 15 Nov 2026</span></div><ProductGallery compact /></div>
+      <div className="product-stage"><div className="stage-label"><span>Inside SentinelOT</span><span>Current interface · 15 Dec 2026</span></div><ProductGallery compact /></div>
     </section>
 
     <div className="protocol-strip shell" aria-label="In-scope industrial protocols"><span>Built around OT protocols</span><ul><li>Modbus TCP</li><li>Siemens S7comm</li><li>DNP3</li><li>EtherNet/IP / CIP</li></ul><Link href="/product/#protocols">View scope <Arrow /></Link></div>

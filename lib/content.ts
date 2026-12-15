@@ -1,11 +1,11 @@
 export const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.sentinelot.site').origin;
 // When the public pages last changed. Used by the sitemap, structured data, footer and llms.txt: update it with each content change.
-export const lastUpdated = { iso: '2026-12-12', label: '12 December 2026' };
+export const lastUpdated = { iso: '2026-12-15', label: '15 December 2026' };
 export const isPublicSite =process.env.VERCEL_ENV !== 'preview' && process.env.NODE_ENV !== 'development' && process.env.SENTINELOT_NOINDEX !== '1';
 export const captureEvidence = {
-  date: '15 November 2026',
-  caption: 'Captured 15 November 2026 · Running local prototype',
-  context: 'Static captures · Retained lab data · Data Stale status preserved',
+  date: '15 December 2026',
+  caption: 'Captured 15 December 2026 · Running local prototype',
+  context: 'Static captures · Retained lab data from 11 December 2026 · Stale status preserved',
   width: 1280,
   height: 720,
 };
@@ -26,11 +26,13 @@ export const applications = [
   ['Manufacturing', 'Trace controller interactions and unexpected writes.'],
 ];
 export const views = [
-  { id: 'inventory', name: 'Asset Inventory', image: '/media/asset-inventory-current.jpg', description: 'See observed endpoints, inferred roles and the protocols they use.', alt: 'SentinelOT asset inventory captured on 15 November 2026, showing retained PLC and client records with product identity, protocols and offline status.' },
-  { id: 'events', name: 'Protocol Events', image: '/media/protocol-events-current.jpg', description: 'Trace industrial operations back to normalized protocol records.', alt: 'SentinelOT protocol events captured on 15 November 2026, showing retained Modbus TCP and S7comm identification records and capture status.' },
-  { id: 'alerts', name: 'Alerts', image: '/media/alerts-current.jpg', description: 'Review rule matches with the context needed to investigate.', alt: 'SentinelOT alert investigations captured on 15 November 2026, showing retained rule matches, severities and investigation states.' },
-  { id: 'network', name: 'Network Map', image: '/media/network-map-current.jpg', description: 'Follow observed communication between discovered endpoints.', alt: 'SentinelOT network map captured on 15 November 2026, showing retained PLC and client communication over Modbus TCP and S7comm.' },
-  { id: 'vulnerabilities', name: 'Vulnerabilities', image: '/media/vulnerabilities-current.jpg', description: 'Review local candidate CVE matches and the identity gaps that affect assessment.', alt: 'SentinelOT offline vulnerability assessment captured on 15 November 2026, showing local database integrity, candidate OpenPLC CVEs and an identity gap. Candidates are not proof of exploitability.' },
+  { id: 'overview', name: 'Overview', image: '/media/overview-current.jpg', description: 'See capture health, observed assets, stored alerts and telemetry freshness at a glance.', alt: 'SentinelOT security overview captured on 15 December 2026, showing capture running, five observed assets across four protocols, stored alert counts and stale telemetry from retained lab data.' },
+  { id: 'inventory', name: 'Asset Inventory', image: '/media/asset-inventory-current.jpg', description: 'See observed endpoints, inferred roles and the protocols they use.', alt: 'SentinelOT asset inventory captured on 15 December 2026, showing retained PLC and HMI records with roles, four protocols, product identity and not-recently-observed status.' },
+  { id: 'events', name: 'Protocol Events', image: '/media/protocol-events-current.jpg', description: 'Trace industrial operations back to normalized protocol records.', alt: 'SentinelOT protocol events captured on 15 December 2026, showing the retained event window of decoded Modbus TCP read requests and responses between HMI and PLC.' },
+  { id: 'alerts', name: 'Alerts', image: '/media/alerts-current.jpg', description: 'Review rule matches with the context needed to investigate.', alt: 'SentinelOT alert investigations captured on 15 December 2026, showing stored alert history with a DNP3 communication gap detection, severity and investigation status.' },
+  { id: 'network', name: 'Network Map', image: '/media/network-map-current.jpg', description: 'Follow observed communication between discovered endpoints.', alt: 'SentinelOT network map captured on 15 December 2026, showing retained HMI and PLC communication over Modbus TCP, S7comm, DNP3 and EtherNet/IP.' },
+  { id: 'vulnerabilities', name: 'Vulnerabilities', image: '/media/vulnerabilities-current.jpg', description: 'Review local candidate CVE matches and the identity gaps that affect assessment.', alt: 'SentinelOT offline vulnerability assessment captured on 15 December 2026, showing a stale local database notice, candidate CVE counts and identity gaps. Candidates are not proof of exploitability.' },
+  { id: 'readiness', name: 'OT Readiness', image: '/media/ot-readiness-current.jpg', description: 'Check passive-monitoring evidence against four OWASP OT risk categories.', alt: 'SentinelOT OT readiness view captured on 15 December 2026, showing sensor availability, vulnerability evidence, signed intelligence and asset baseline status. Readiness evidence, not a compliance certification.' },
 ];
 export type DemoMedia = { src: string; poster: string; captions: string; transcript: string };
 // Set only when the actual recording, reviewed captions, poster and transcript are supplied.
