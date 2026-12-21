@@ -1,6 +1,6 @@
 'use client';
 import { useEffect, useRef, useState } from 'react';
-import { captureEvidence, views } from '@/lib/content';
+import { captureEvidence, screenshotSizes, screenshotSrcSet, views } from '@/lib/content';
 import { Expand } from './Icons';
 
 // Product tour: every dashboard view as a tab, shown inside a console window frame.
@@ -38,7 +38,7 @@ export default function ProductGallery({ initial = 0 }: { initial?: number }) {
         <div className="window-media">
           {error
             ? <p className="image-message" role="alert">This screenshot could not load. <button className="button small secondary" onClick={() => { setError(false); setLoaded(false); setRetry(retry + 1); }}>Try again</button></p>
-            : <img ref={screenshot} key={`${view.image}-${retry}`} src={view.image} alt={view.alt} width={captureEvidence.width} height={captureEvidence.height} onLoad={() => setLoaded(true)} onError={() => setError(true)} onClick={() => dialog.current?.showModal()} className="zoomable" loading="lazy" decoding="async" />}
+            : <img ref={screenshot} key={`${view.image}-${retry}`} src={view.image} srcSet={screenshotSrcSet(view.image)} sizes={screenshotSizes.tour} alt={view.alt} width={captureEvidence.width} height={captureEvidence.height} onLoad={() => setLoaded(true)} onError={() => setError(true)} onClick={() => dialog.current?.showModal()} className="zoomable" loading="lazy" decoding="async" />}
           {!error && <button className="expand-button" onClick={() => dialog.current?.showModal()}><Expand size={14} /> Enlarge<span className="visually-hidden"> {view.name} screenshot</span></button>}
         </div>
       </div>

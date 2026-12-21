@@ -6,6 +6,7 @@ function Icon({ size = 18, className, children }: IconProps & { children: React.
 }
 
 export function Arrow(props: IconProps) { return <Icon className="icon-arrow" {...props}><path d="M4 12h15M13 6l6 6-6 6" /></Icon>; }
+export function ArrowLeft(props: IconProps) { return <Icon className="icon-arrow-left" {...props}><path d="M20 12H5M11 6l-6 6 6 6" /></Icon>; }
 export function ArrowUp(props: IconProps) { return <Icon className="icon-arrow-up" {...props}><path d="M12 20V5M6 11l6-6 6 6" /></Icon>; }
 export function Download(props: IconProps) { return <Icon {...props}><path d="M12 4v11m-5-5 5 5 5-5M5 16v4h14v-4" /></Icon>; }
 export function Expand(props: IconProps) { return <Icon {...props}><path d="M14 4h6v6M10 20H4v-6M20 4l-7 7M4 20l7-7" /></Icon>; }

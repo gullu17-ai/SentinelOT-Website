@@ -4,10 +4,14 @@ from urllib.parse import unquote, urlsplit
 from xml.etree import ElementTree as ET
 import json
 import os
+import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1] / 'out'
-ROUTES = ['/', '/product/', '/research/', '/about/']
+PAGES = ['/', '/product/', '/research/', '/about/']
+# Research articles, read from lib/articles.ts so a new article is checked automatically.
+ARTICLES = [f'/research/{slug}/' for slug in re.findall(r"slug: '([a-z0-9-]+)'", (Path(__file__).resolve().parents[1] / 'lib' / 'articles.ts').read_text())]
+ROUTES = PAGES + ARTICLES
 ORIGIN = os.environ.get('NEXT_PUBLIC_SITE_URL', 'https://www.sentinelot.site').rstrip('/')
 PREVIEW = '--preview' in sys.argv
 class Page(HTMLParser):
@@ -57,7 +61,7 @@ for route, page in pages.items():
     if not PREVIEW and ('noindex' in directives or 'index' not in directives or 'follow' not in directives): errors.append(f'{route}: production indexing is blocked')
     entities = [entity for block in page.structured for entity in block.get('@graph', [block])]
     types = {entity.get('@type') for entity in entities}
-    for required in ['Organization', 'WebSite', 'SoftwareApplication', 'WebPage'] + ([] if route == '/' else ['BreadcrumbList']):
+    for required in ['Organization', 'WebSite', 'SoftwareApplication', 'WebPage'] + ([] if route == '/' else ['BreadcrumbList']) + (['TechArticle'] if route in ARTICLES else []):
         if required not in types: errors.append(f'{route}: missing {required} structured data')
     if route == '/product/':
         faqs = [entity for entity in entities if entity.get('@type') == 'FAQPage']
@@ -80,7 +84,7 @@ for route, page in pages.items():
         checked += 1
 tree=ET.parse(ROOT/'sitemap.xml')
 urls={el.text for el in tree.iter() if el.tag.endswith('}loc')}
-if len(urls)!=4: errors.append('Sitemap must contain four public pages')
+if len(urls) != len(ROUTES): errors.append(f'Sitemap must contain {len(ROUTES)} public pages')
 if urls != {ORIGIN + route for route in ROUTES}: errors.append('Sitemap points to an unexpected origin')
 robots = ROOT / 'robots.txt'
 if not robots.exists(): errors.append('robots.txt is missing')
@@ -92,4 +96,4 @@ facts = ROOT / 'llms.txt'
 if not facts.is_file() or ORIGIN + '/research/' not in facts.read_text(): errors.append('Missing or incorrectly linked plain-text project facts')
 if errors:
     raise SystemExit('\n'.join(errors))
-print(f'PASS: {len(pages)} pages; {checked} local references; indexing, canonical origin, JSON-LD, visible FAQs, project facts and sitemap.')
+print(f'PASS: {len(PAGES)} pages and {len(ARTICLES)} articles; {checked} local references; indexing, canonical origin, JSON-LD, visible FAQs, project facts and sitemap.')

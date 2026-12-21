@@ -38,7 +38,7 @@ export function Footer() {
   return <footer className="site-footer"><div className="shell">
     <div className="footer-main">
       <div><Link href="/" className="brand" aria-label="SentinelOT home"><Brand /></Link><p>Passive, offline-first monitoring for industrial control networks. Research prototype, developed at FAST NUCES Islamabad.</p></div>
-      <nav aria-label="Footer navigation"><strong>Site</strong><Link href="/product/">Product</Link><Link href="/research/">Research</Link><Link href="/about/">About</Link><Link href="/about/#contact">Contact</Link></nav>
+      <nav aria-label="Footer navigation"><strong>Site</strong><Link href="/product/">Product</Link><Link href="/research/">Research</Link><Link href="/research/#articles">Articles</Link><Link href="/about/">About</Link><Link href="/about/#contact">Contact</Link></nav>
       <div className="footer-brief"><strong>Resources</strong><a href={briefHref} download>Product brief <Download size={15} /></a><span>PDF · 2 pages</span><a href={demoHref}>Request a demo</a></div>
     </div>
     <div className="footer-bottom"><p>© 2026 SentinelOT</p><p>Last updated <time dateTime={lastUpdated.iso}>{lastUpdated.label}</time></p><a href="#top">Back to top <ArrowUp size={14} /></a></div>

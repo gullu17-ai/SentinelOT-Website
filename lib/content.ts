@@ -1,6 +1,6 @@
 export const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.sentinelot.site').origin;
 // When the public pages last changed. Used by the sitemap, structured data, footer and llms.txt: update it with each content change.
-export const lastUpdated = { iso: '2026-12-15', label: '15 December 2026' };
+export const lastUpdated = { iso: '2026-12-21', label: '21 December 2026' };
 export const isPublicSite =process.env.VERCEL_ENV !== 'preview' && process.env.NODE_ENV !== 'development' && process.env.SENTINELOT_NOINDEX !== '1';
 export const captureEvidence = {
   date: '15 December 2026',
@@ -8,6 +8,17 @@ export const captureEvidence = {
   context: 'Static captures · Retained lab data from 11 December 2026 · Stale status preserved',
   width: 1280,
   height: 720,
+};
+// Responsive WebP copies of each screenshot, written by scripts/make-screenshot-variants.py:
+// keep these widths in step with that script. The JPG stays as the src fallback.
+export const screenshotWidths = [640, 960, 1280];
+export const screenshotSrcSet = (image: string) => screenshotWidths.map(width => `${image.replace(/\.jpg$/, `-${width}.webp`)} ${width}w`).join(', ');
+// How wide each placement renders, measured at 360 to 1920 px viewports. Breakpoints follow globals.css.
+export const screenshotSizes = {
+  hero: '(min-width: 1081px) 620px, calc(100vw - 32px)',
+  tour: '(min-width: 1081px) 860px, (min-width: 1000px) 960px, calc(100vw - 32px)',
+  demo: '(min-width: 1081px) 720px, (min-width: 1000px) 960px, calc(100vw - 32px)',
+  console: '(min-width: 861px) 420px, calc(100vw - 64px)',
 };
 export const team = [
   { name: 'Muhammad Abdullah', role: 'Project Lead & OT Security', email: 'i232064@isb.nu.edu.pk', primary: true },

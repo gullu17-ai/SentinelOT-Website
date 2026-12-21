@@ -6,7 +6,7 @@ import StatusPanel from '@/components/StatusPanel';
 import Pipeline from '@/components/Pipeline';
 import { Arrow, ContactBand, DemoLink } from '@/components/Site';
 import { Copy, Lock, Rules, capabilityIcons } from '@/components/Icons';
-import { capabilities, captureEvidence, localPrinciples, team, views } from '@/lib/content';
+import { capabilities, captureEvidence, localPrinciples, screenshotSizes, screenshotSrcSet, team, views } from '@/lib/content';
 
 const principleIcons = { copy: Copy, local: Lock, rules: Rules } as const;
 const overview = views[0];
@@ -26,7 +26,7 @@ export default function Home() {
         <figure className="hero-visual">
           <div className="window">
             <div className="window-bar"><span className="mono">sentinelot / overview</span><span className="window-state">Retained lab data</span></div>
-            <img src={overview.image} alt={overview.alt} width={captureEvidence.width} height={captureEvidence.height} fetchPriority="high" />
+            <img src={overview.image} alt={overview.alt} srcSet={screenshotSrcSet(overview.image)} sizes={screenshotSizes.hero} width={captureEvidence.width} height={captureEvidence.height} fetchPriority="high" />
           </div>
           <figcaption className="window-caption">The running prototype, {captureEvidence.date}. Lab devices were offline, so the counts shown are retained data marked stale. <a href="#tour-title">See all seven views</a></figcaption>
         </figure>

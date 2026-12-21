@@ -1,4 +1,5 @@
 import { Arrow, ArrowLeftRight, ArrowUp } from './Icons';
+import { screenshotSizes, screenshotSrcSet } from '@/lib/content';
 
 // Proposed physical architecture. Equipment photos are the FYP poster illustrations, not a deployment.
 export default function Architecture() {
@@ -30,7 +31,7 @@ export default function Architecture() {
       </div>
       <p className="arch-drop"><strong>Separate management connection</strong>Operator access to the local dashboard</p>
       <figure className="arch-console">
-        <div className="window"><div className="window-bar"><span className="mono">sentinelot / inventory</span></div><img src="/media/asset-inventory-current.jpg" alt="SentinelOT asset inventory dashboard captured from the running prototype on 15 December 2026, with retained lab data and stale status." width="1280" height="720" loading="lazy" /></div>
+        <div className="window"><div className="window-bar"><span className="mono">sentinelot / inventory</span></div><img src="/media/asset-inventory-current.jpg" srcSet={screenshotSrcSet('/media/asset-inventory-current.jpg')} sizes={screenshotSizes.console} alt="SentinelOT asset inventory dashboard captured from the running prototype on 15 December 2026, with retained lab data and stale status." width="1280" height="720" loading="lazy" /></div>
         <figcaption><strong>Local security dashboard</strong><p>Assets, protocol events, alerts, network map and vulnerabilities. Actual prototype screenshot with retained lab data.</p><a className="text-link" href="#platform">Explore the dashboard views <ArrowUp size={15} /></a></figcaption>
       </figure>
     </div>

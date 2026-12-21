@@ -4,7 +4,7 @@ import Hardware from '@/components/Hardware';
 import Architecture from '@/components/Architecture';
 import Demo from '@/components/Demo';
 import { ContactBand, DemoLink } from '@/components/Site';
-import { applications, capabilities, captureEvidence, protocols, views } from '@/lib/content';
+import { applications, capabilities, captureEvidence, protocols, screenshotSizes, screenshotSrcSet, views } from '@/lib/content';
 
 const networkView = views.find(view => view.id === 'network')!;
 import PageSchema from '@/components/PageSchema';
@@ -33,7 +33,7 @@ export default function Product() {
         <figure className="hero-visual">
           <div className="window">
             <div className="window-bar"><span className="mono">sentinelot / network</span><span className="window-state">Retained lab data</span></div>
-            <img src={networkView.image} alt={networkView.alt} width={captureEvidence.width} height={captureEvidence.height} fetchPriority="high" />
+            <img src={networkView.image} alt={networkView.alt} srcSet={screenshotSrcSet(networkView.image)} sizes={screenshotSizes.hero} width={captureEvidence.width} height={captureEvidence.height} fetchPriority="high" />
           </div>
           <figcaption className="window-caption">Observed communication between the lab HMI and PLC, captured {captureEvidence.date}.</figcaption>
         </figure>

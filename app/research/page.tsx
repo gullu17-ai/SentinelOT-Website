@@ -3,6 +3,7 @@ import StatusPanel from '@/components/StatusPanel';
 import { pageMetadata } from '@/lib/metadata';
 import Link from 'next/link';
 import { Arrow, BriefLink, ContactBand } from '@/components/Site';
+import { ArticleList } from '@/components/Article';
 export const metadata = pageMetadata('OT/ICS Security Research & Evidence', 'The research behind the SentinelOT prototype: protocol semantics, configurable rules, public dataset validation and a clear account of current limitations.', '/research/');
 const evidence = [
   ['Protocol semantics before labels', 'Detection uses decoded operations, request direction and configured thresholds. The goal is to connect an alert to the industrial action behind it. An authorized source does not prove operator intent; investigation still needs process context.'],
@@ -52,7 +53,12 @@ export default function Research() {
       <div className="evidence-list">{evidence.map(([title, body]) => <article key={title}><h3>{title}</h3><p>{body}</p></article>)}</div>
     </section>
 
-    <section className="section soft" id="limitations" aria-labelledby="limits-title"><div className="shell split">
+    <section className="section soft" id="articles" aria-labelledby="articles-title"><div className="shell">
+      <div className="section-head"><h2 id="articles-title">Research articles.</h2><p>What we tested, what it showed and where it stops, written from the prototype’s own records.</p></div>
+      <ArticleList />
+    </div></section>
+
+    <section className="section" id="limitations" aria-labelledby="limits-title"><div className="shell split">
       <div><h2 id="limits-title">Context matters. So do the gaps.</h2><p className="lede">The known limitations, stated plainly so nobody has to find them later.</p></div>
       <div className="faq">
         <details open><summary>Capture and protocol coverage</summary><p>Visibility depends on what crosses the monitored link, capture quality and the installed analyzers. Silent devices may remain unseen. S7comm coverage does not imply S7comm Plus support. DNP3 enumeration and information gathering remain documented gaps.</p></details>
@@ -62,10 +68,10 @@ export default function Research() {
       </div>
     </div></section>
 
-    <section className="section shell split" id="roadmap" aria-labelledby="roadmap-title">
+    <section className="section soft" id="roadmap" aria-labelledby="roadmap-title"><div className="shell split">
       <div><h2 id="roadmap-title">A deliberate path forward.</h2><p className="lede">Development goals, with no delivery dates or completion claims attached.</p></div>
       <div className="roadmap">{roadmap.map(([title, body]) => <article key={title}><span className="state">Planned</span><div><h3>{title}</h3><p>{body}</p></div></article>)}</div>
-    </section>
+    </div></section>
     <ContactBand />
   </>;
 }

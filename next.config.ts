@@ -4,13 +4,14 @@ const staticExport = process.env.SENTINELOT_STATIC_EXPORT === '1';
 
 // Baseline browser protections. There is deliberately no script-restricting
 // Content-Security-Policy: Next.js inlines bootstrap and JSON-LD scripts, and a
-// policy for those needs nonces. frame-ancestors only stops other sites framing pages.
+// policy for those needs nonces, which would end static prerendering. The policy
+// stops other sites framing pages, blocks plugin content and pins <base> to this origin.
 const securityHeaders = [
   { key: 'X-Content-Type-Options', value: 'nosniff' },
   { key: 'Referrer-Policy', value: 'strict-origin-when-cross-origin' },
   { key: 'X-Frame-Options', value: 'DENY' },
-  { key: 'Content-Security-Policy', value: "frame-ancestors 'none'" },
-  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=(), browsing-topics=()' },
+  { key: 'Content-Security-Policy', value: "frame-ancestors 'none'; object-src 'none'; base-uri 'self'" },
+  { key: 'Permissions-Policy', value: 'camera=(), microphone=(), geolocation=()' },
 ];
 
 const config: NextConfig = {

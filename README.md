@@ -29,6 +29,18 @@ python3 -m http.server 3001 --bind 127.0.0.1 --directory out
 
 The deployable static files are in `out/`. The verification helper checks internal links, anchor targets, image/script/style paths, page metadata, landmarks and the sitemap. It uses only Python's standard library.
 
+After replacing any `public/media/*-current.jpg` screenshot, regenerate its responsive WebP copies (640, 960 and 1280 px), which the pages serve through `srcSet`. This needs Pillow:
+
+```sh
+python3 scripts/make-screenshot-variants.py
+```
+
+After a production deploy that changes page content, tell Bing and the other IndexNow engines. The script checks that the key file in `public/` is live first; `--dry-run` lists the URLs without submitting:
+
+```sh
+node scripts/indexnow.mjs
+```
+
 ## Pages and public content
 
 - `/`: centered hero with a research-prototype badge, the dashboard gallery directly beneath it, protocol chips, local-by-design principles, capability cards, the network animation in its own section, application tiles and a lab/planned status checklist.

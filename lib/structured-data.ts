@@ -1,4 +1,5 @@
 import { lastUpdated, siteUrl, team } from './content';
+import { type Article, articleAuthors, articlePath } from './articles';
 
 const personId = (name: string) => `${siteUrl}/about/#${name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}`;
 
@@ -19,6 +20,19 @@ export function pageEntities(name: string, path: string, description: string) {
     '@graph': [
       { '@type': 'WebPage', '@id': `${pageUrl}#page`, name, url: pageUrl, description, inLanguage: 'en', dateModified: lastUpdated.iso, isPartOf: { '@id': `${siteUrl}/#website` }, about: { '@id': `${siteUrl}/#software` }, ...(path !== '/' ? { breadcrumb: { '@id': `${pageUrl}#breadcrumb` } } : {}) },
       ...(path === '/' ? [] : [{ '@type': 'BreadcrumbList', '@id': `${pageUrl}#breadcrumb`, itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` }, { '@type': 'ListItem', position: 2, name, item: pageUrl }] }]),
+    ],
+  };
+}
+
+// An article page: the WebPage, the TechArticle it carries, and Home > Research > article.
+export function articleEntities(article: Article) {
+  const pageUrl = `${siteUrl}${articlePath(article.slug)}`;
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'WebPage', '@id': `${pageUrl}#page`, name: article.headline, url: pageUrl, description: article.description, inLanguage: 'en', datePublished: article.published, dateModified: article.updated, isPartOf: { '@id': `${siteUrl}/#website` }, mainEntity: { '@id': `${pageUrl}#article` }, breadcrumb: { '@id': `${pageUrl}#breadcrumb` } },
+      { '@type': 'TechArticle', '@id': `${pageUrl}#article`, headline: article.headline, description: article.description, url: pageUrl, mainEntityOfPage: { '@id': `${pageUrl}#page` }, datePublished: article.published, dateModified: article.updated, inLanguage: 'en', author: articleAuthors.map(name => ({ '@id': personId(name) })), publisher: { '@id': `${siteUrl}/#project` }, about: { '@id': `${siteUrl}/#software` }, isPartOf: { '@id': `${siteUrl}/#website` }, image: `${siteUrl}/social-preview.png`, keywords: article.keywords.join(', ') },
+      { '@type': 'BreadcrumbList', '@id': `${pageUrl}#breadcrumb`, itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: `${siteUrl}/` }, { '@type': 'ListItem', position: 2, name: 'Research', item: `${siteUrl}/research/` }, { '@type': 'ListItem', position: 3, name: article.headline, item: pageUrl }] },
     ],
   };
 }
