@@ -261,8 +261,9 @@ for i, (name, scope, limit) in enumerate(protocols):
     para(cols[2], y + 8, limit, w=col_w[2], size=7.4, color=MUTED, leading=10.4)
 
 # Status (left) and contact (right).
-low_top = t_top + table_h + 24
-left_w = CW * .54
+low_top = t_top + table_h + 20
+# At .50 the contact intro wraps to two lines, which leaves room for three contacts above the footer.
+left_w = CW * .50
 text(M, low_top, 'Where SentinelOT stands', 12, 'Bold', INK, -.3)
 status = [('End-to-end lab path', 'Capture, discovery, rules, matching, dashboard', True),
           ('Selected public dataset captures', 'Modbus TCP, S7comm, DNP3, EtherNet/IP paths', True),
@@ -282,21 +283,27 @@ text(M, s_top + 5 * 27 + 7, 'No production readiness, customer deployments or ce
 
 cx = M + left_w + 20
 cw = W - M - cx
-c_h = s_top + 5 * 27 + 16 - low_top
+intro = 'A walkthrough of passive capture, asset discovery and an alert traced to the rule that matched, in our lab.'
+_, intro_h = Paragraph(intro, ParagraphStyle('p', fontName='Body', fontSize=7.8, leading=11.2)).wrap(cw - 32, H)
+people = [('Muhammad Abdullah', 'Project Lead & OT Security', 'i232064@isb.nu.edu.pk'),
+          ('Usman Khan', 'Platform & Dashboard Development', 'i232069@isb.nu.edu.pk'),
+          ('Momin Amin', 'Industrial Lab & Integration', 'i232081@isb.nu.edu.pk')]
+# Each contact row: a rule, then name, role and email; the email's descenders end 34 below the rule.
+rows_top, row_h = 36 + intro_h + 8, 36
+# The box matches the status column, growing only when the contacts need more room.
+c_h = max(s_top + 5 * 27 + 16 - low_top, rows_top + (len(people) - 1) * row_h + 34 + 12)
+assert low_top + c_h <= 790, 'contact box runs into the footer'
 box(cx, low_top, cw, c_h, fill=NIGHT, radius=10)
 text(cx + 16, low_top + 16, 'Request a demo', 13, 'Bold', white, -.3)
-para(cx + 16, low_top + 36, 'A walkthrough of passive capture, asset discovery and an alert traced to the rule that matched, in our lab.',
-     w=cw - 32, size=7.8, color=NIGHT_TEXT2, leading=11.2)
-people = [('Muhammad Abdullah', 'Project Lead & OT Security', 'i232064@isb.nu.edu.pk'),
-          ('Usman Khan', 'Platform & Dashboard Development', 'i232069@isb.nu.edu.pk')]
+para(cx + 16, low_top + 36, intro, w=cw - 32, size=7.8, color=NIGHT_TEXT2, leading=11.2)
 for i, (name, role, email) in enumerate(people):
-    y = low_top + 82 + i * 40
-    hline(cx + 16, cx + cw - 16, y - 7, NIGHT_LINE)
+    y = low_top + rows_top + i * row_h + 5
+    hline(cx + 16, cx + cw - 16, y - 5, NIGHT_LINE)
     text(cx + 16, y, name, 8.5, 'Bold', white)
-    text(cx + 16, y + 12, role, 6.9, 'Body', NIGHT_TEXT2)
-    text(cx + 16, y + 23, email, 7.5, 'Mono', LIME)
+    text(cx + 16, y + 11, role, 6.9, 'Body', NIGHT_TEXT2)
+    text(cx + 16, y + 21, email, 7.5, 'Mono', LIME)
     c.linkURL('mailto:' + email + ('?subject=SentinelOT%20demo%20request' if email == DEMO_EMAIL else ''),
-              (cx + 16, H - y - 31, cx + cw - 16, H - y - 21), relative=0, thickness=0)
+              (cx + 16, H - y - 30, cx + cw - 16, H - y - 20), relative=0, thickness=0)
 footer(2)
 c.save()
 print(OUTPUT)

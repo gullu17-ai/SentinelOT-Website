@@ -11,7 +11,7 @@ The steps below need the site owner's own sign-ins. Paste everything below the l
 
 ---
 
-You are helping me, the owner of https://www.sentinelot.site, finish launching the site in search engines and get it linked from relevant places. I am signed in to Google, Bing, GitHub and LinkedIn in my browser. The site is SentinelOT, an offline-first OT/ICS security monitoring **research prototype** built by Muhammad Abdullah and Usman Khan at FAST NUCES Islamabad. Do the steps below in order.
+You are helping me, the owner of https://www.sentinelot.site, finish launching the site in search engines and get it linked from relevant places. I am signed in to Google, Bing, GitHub and LinkedIn in my browser. The site is SentinelOT, an offline-first OT/ICS security monitoring **research prototype** built by Muhammad Abdullah, Usman Khan and Momin Amin at FAST NUCES Islamabad. Do the steps below in order.
 
 Rules:
 - Before you submit any form, publish any post or send any message, show me exactly what will be submitted and wait for me to say yes.
@@ -69,11 +69,11 @@ The site's code is in https://github.com/gullu17-ai/SentinelOT-Website.
 - Name: `SentinelOT: Offline-first OT/ICS Security Monitoring`
 - Associated with: FAST NUCES Islamabad
 - Project URL: `https://www.sentinelot.site`
-- Contributors: add the other team member
+- Contributors: add the other team members
 - Description:
   > A research prototype for monitoring industrial networks without a cloud connection. SentinelOT reads a copy of HMI and PLC traffic, discovers assets, raises explainable protocol-aware alerts for Modbus TCP, S7comm, DNP3 and EtherNet/IP, and matches devices against locally imported vulnerability data. Tested end-to-end in a lab and against public ICS datasets; physical deployment is planned.
 
-**B. Post about it** (Muhammad Abdullah posts first; Usman Khan reposts with one line of his own).
+**B. Post about it** (Muhammad Abdullah posts first; Usman Khan and Momin Amin each repost with a line of their own).
 > We've published the first research notes from SentinelOT, our offline-first OT/ICS security monitoring prototype at FAST NUCES Islamabad.
 >
 > Four write-ups, including the results that didn't go our way:
@@ -101,7 +101,7 @@ Draft this email from the project lead to the project supervisor. Leave the supe
 > Could the department add a link to it from the final-year-project or research page, or point us to the right person to ask? A link from the university helps search engines and visitors confirm it's a genuine FAST NUCES project.
 >
 > Thank you,
-> Muhammad Abdullah and Usman Khan
+> Muhammad Abdullah, Usman Khan and Momin Amin
 > FAST NUCES Islamabad
 
 ## When you're done

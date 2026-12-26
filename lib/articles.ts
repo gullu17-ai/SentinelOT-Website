@@ -17,7 +17,7 @@ export type Article = {
   keywords: string[];
 };
 
-export const articleAuthors = ['Muhammad Abdullah', 'Usman Khan'];
+export const articleAuthors = ['Muhammad Abdullah', 'Usman Khan', 'Momin Amin'];
 
 export const articles: Article[] = [
   {

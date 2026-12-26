@@ -22,7 +22,7 @@ export default function ArticleLayout({ article, sources, children }: { article:
         <h1 id="article-title">{article.headline}</h1>
         <p className="lede">{article.description}</p>
         <p className="byline">
-          <span>By {articleAuthors.map((name, i) => <span key={name}>{i > 0 && ' and '}<Link href={personAnchor(name)}>{name}</Link></span>)}</span>
+          <span>By {articleAuthors.map((name, i) => <span key={name}>{i > 0 && (i === articleAuthors.length - 1 ? ' and ' : ', ')}<Link href={personAnchor(name)}>{name}</Link></span>)}</span>
           <span>Published <time dateTime={article.published}>{formatDate(article.published)}</time></span>
           {article.updated !== article.published && <span>Updated <time dateTime={article.updated}>{formatDate(article.updated)}</time></span>}
           <span>{article.minutes} min read</span>

@@ -98,8 +98,8 @@ export default function Home() {
     <section className="section soft" aria-labelledby="team-title">
       <div className="shell">
         <div className="section-head">
-          <h2 id="team-title">A two-person team that shows its work.</h2>
-          <p>OT security and platform engineering, working from FAST NUCES Islamabad.</p>
+          <h2 id="team-title">A three-person team that shows its work.</h2>
+          <p>OT security, platform engineering and lab integration, working from FAST NUCES Islamabad.</p>
         </div>
         <div className="team-row">{team.map(person => <article key={person.email} className="person">
           <span className="avatar" aria-hidden="true">{person.name.split(' ').map(part => part[0]).join('')}</span>

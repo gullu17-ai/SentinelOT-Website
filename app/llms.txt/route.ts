@@ -18,7 +18,7 @@ Last updated: ${lastUpdated.iso}
 - [Overview](${siteUrl}/): Project identity, capabilities and product screenshots.
 - [Product](${siteUrl}/product/): Dashboard views, protocol scope, proposed architecture and common questions.
 - [Research](${siteUrl}/research/): Evidence, dataset boundaries, limitations and roadmap.
-- [Team and contact](${siteUrl}/about/): Muhammad Abdullah and Usman Khan; approved contact details.
+- [Team and contact](${siteUrl}/about/): Muhammad Abdullah, Usman Khan and Momin Amin; approved contact details.
 
 ## Research articles
 ${articles.map(article => `- [${article.headline}](${siteUrl}${articlePath(article.slug)}): ${article.description}`).join('\n')}

@@ -1,6 +1,6 @@
 export const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL || 'https://www.sentinelot.site').origin;
 // When the public pages last changed. Used by the sitemap, structured data, footer and llms.txt: update it with each content change.
-export const lastUpdated = { iso: '2026-12-21', label: '21 December 2026' };
+export const lastUpdated = { iso: '2026-12-26', label: '26 December 2026' };
 export const isPublicSite =process.env.VERCEL_ENV !== 'preview' && process.env.NODE_ENV !== 'development' && process.env.SENTINELOT_NOINDEX !== '1';
 export const captureEvidence = {
   date: '15 December 2026',
@@ -23,6 +23,7 @@ export const screenshotSizes = {
 export const team = [
   { name: 'Muhammad Abdullah', role: 'Project Lead & OT Security', email: 'i232064@isb.nu.edu.pk', primary: true },
   { name: 'Usman Khan', role: 'Platform & Dashboard Development', email: 'i232069@isb.nu.edu.pk', primary: true },
+  { name: 'Momin Amin', role: 'Industrial Lab & Integration', email: 'i232081@isb.nu.edu.pk', primary: false },
 ];
 // Request a demo is an email to the project lead; the site sends nothing itself.
 export const demoEmail = team[0].email;

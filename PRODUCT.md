@@ -45,7 +45,7 @@ Industrial visibility that stays on site. SentinelOT combines four things in one
 - Name: SentinelOT (one word, "OT" capitalised). Not related to SentinelOne or Microsoft Sentinel; keep the disambiguation FAQ.
 - Circuit monogram in `public/media/sentinelot-mark.svg` (from the FYP poster vector). Dashboard screenshots keep their own branding as captured.
 - Voice: plain, confident, exact. Claims are tied to evidence; uncertainty is stated, not hidden.
-- Team (approved): Muhammad Abdullah, Project Lead & OT Security; Usman Khan, Platform & Dashboard Development. Public contact emails as in `lib/content.ts`.
+- Team (approved): Muhammad Abdullah, Project Lead & OT Security; Usman Khan, Platform & Dashboard Development; Momin Amin, Industrial Lab & Integration. Public contact emails as in `lib/content.ts`.
 
 ## Evidence on Hand
 

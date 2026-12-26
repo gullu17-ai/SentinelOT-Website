@@ -2,7 +2,7 @@ import PageSchema from '@/components/PageSchema';
 import { pageMetadata } from '@/lib/metadata';
 import { Arrow, BriefLink, DemoLink } from '@/components/Site';
 import { team } from '@/lib/content';
-export const metadata = pageMetadata('Team & Contact · FAST NUCES Islamabad', 'Meet Muhammad Abdullah and Usman Khan, who are developing the SentinelOT OT/ICS monitoring research prototype at FAST NUCES Islamabad. Contact the team.', '/about/');
+export const metadata = pageMetadata('Team & Contact · FAST NUCES Islamabad', 'Meet Muhammad Abdullah, Usman Khan and Momin Amin, who are developing the SentinelOT OT/ICS monitoring research prototype at FAST NUCES Islamabad. Contact the team.', '/about/');
 export default function About() {
   return <>
     <PageSchema name="Team & Contact" path="/about/" description="The SentinelOT research team at FAST NUCES Islamabad and approved contact details." />
