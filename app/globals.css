@@ -264,6 +264,8 @@ code, .mono { font-family: var(--font-mono-stack); font-size: .92em; }
 .person .role { color: var(--ink-2); font-size: var(--text-sm); }
 .person a { font-size: var(--text-xs); color: var(--muted); word-break: break-all; text-decoration: none; }
 .person a:hover { color: var(--ink); text-decoration: underline; }
+.person-bio { grid-column: 1 / -1; margin-top: 12px; font-size: var(--text-sm); color: var(--ink-2); }
+.person-links { grid-column: 1 / -1; display: flex; gap: 16px; margin-top: 8px; }
 .team-foot { margin-top: 20px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: var(--text-sm); color: var(--muted); }
 
 /* ---------- CTA band ---------- */
@@ -469,7 +471,9 @@ code, .mono { font-family: var(--font-mono-stack); font-size: .92em; }
 .prose .steps { list-style: decimal; }
 .prose .bullets li::marker, .prose .steps li::marker { color: var(--muted); }
 .prose .bullets + p, .prose .steps + p, .table-scroll + p, .article-figure + p, .article-figure + h2 { margin-top: 18px; }
-.table-scroll { margin-top: 24px; overflow-x: auto; overscroll-behavior-x: contain; border: 1px solid var(--line-strong); border-radius: var(--r); }
+.table-scroll { margin-top: 24px; overflow-x: auto; overscroll-behavior-x: contain; border: 1px solid var(--line-strong); border-radius: var(--r);
+  background: linear-gradient(to right, var(--bg) 40%, transparent) left / 40px 100% no-repeat local, linear-gradient(to left, var(--bg) 40%, transparent) right / 40px 100% no-repeat local,
+    linear-gradient(to right, rgb(0 0 0 / .14), transparent) left / 14px 100% no-repeat scroll, linear-gradient(to left, rgb(0 0 0 / .14), transparent) right / 14px 100% no-repeat scroll; }
 .data-table { width: 100%; border-collapse: collapse; font-size: var(--text-sm); }
 .data-table caption { caption-side: top; text-align: left; padding: 12px 16px; font-size: var(--text-xs); font-weight: 500; color: var(--muted); border-bottom: 1px solid var(--line); background: var(--bg-soft); }
 .data-table th, .data-table td { padding: 11px 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
@@ -478,7 +482,7 @@ code, .mono { font-family: var(--font-mono-stack); font-size: .92em; }
 .data-table tfoot { border-top: 1px solid var(--line-strong); font-weight: 600; }
 .data-table .num { text-align: right; white-space: nowrap; }
 .data-table td.num { font-family: var(--font-mono-stack); font-size: .92em; }
-.data-table code { background: none; padding: 0; }
+.data-table code { background: none; padding: 0; overflow-wrap: normal; }
 .data-table.hashes td:last-child code { font-size: .8em; word-break: break-all; }
 .table-note { margin-top: 10px; font-size: var(--text-xs); color: var(--muted); }
 .article-figure { margin-top: 32px; }

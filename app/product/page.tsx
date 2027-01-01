@@ -1,3 +1,4 @@
+import Link from 'next/link';
 import { pageMetadata } from '@/lib/metadata';
 import ProductGallery from '@/components/ProductGallery';
 import Hardware from '@/components/Hardware';
@@ -63,6 +64,7 @@ export default function Product() {
     <section className="section soft" id="protocols" aria-labelledby="protocols-title"><div className="shell">
       <div className="section-head"><h2 id="protocols-title">Four industrial protocols, with defined boundaries.</h2><p>Tested scope depends on installed analyzers, decoded fields and configured rules. Supporting a protocol does not mean every operation is covered.</p></div>
       <div className="protocol-table"><div className="protocol-header"><span>Protocol</span><span>Evidence scope</span><span>Limitations</span></div>{protocols.map(item => <article className="protocol-row-item" key={item.name}><h3>{item.name}</h3><p><span className="mobile-label">Evidence scope</span>{item.scope}</p><p className="limit"><span className="mobile-label">Limitations</span>{item.limit}</p></article>)}</div>
+      <p className="more-link">From the research: <Link href="/research/dnp3-attack-detection-zeek/">detecting DNP3 attacks with Zeek</Link>, <Link href="/research/public-ics-suricata-snort-rules/">public ICS Suricata and Snort rules</Link> and <Link href="/research/offline-vulnerability-matching-air-gapped-ot/">offline vulnerability matching</Link>.</p>
     </div></section>
 
     <Architecture />

@@ -29,11 +29,11 @@ export default function Page() {
       <caption>Attack request functions in one capture per scenario</caption>
       <thead><tr><th scope="col">Scenario</th><th scope="col">Zeek <code>fc_request</code></th><th scope="col" className="num">Requests observed</th></tr></thead>
       <tbody>
-        <tr><td>Disable unsolicited messages</td><td><code>DISABLE_UNSOLICITED</code></td><td className="num">3,384</td></tr>
-        <tr><td>Cold restart</td><td><code>COLD_RESTART</code></td><td className="num">3,368</td></tr>
-        <tr><td>Warm restart</td><td><code>WARM_RESTART</code></td><td className="num">3,368</td></tr>
-        <tr><td>Initialize data</td><td><code>INITIALIZE_DATA</code></td><td className="num">261</td></tr>
-        <tr><td>Stop application</td><td><code>STOP_APPL</code></td><td className="num">265</td></tr>
+        <tr><td>Disable unsolicited messages</td><td><code>DISABLE_<wbr />UNSOLICITED</code></td><td className="num">3,384</td></tr>
+        <tr><td>Cold restart</td><td><code>COLD_<wbr />RESTART</code></td><td className="num">3,368</td></tr>
+        <tr><td>Warm restart</td><td><code>WARM_<wbr />RESTART</code></td><td className="num">3,368</td></tr>
+        <tr><td>Initialize data</td><td><code>INITIALIZE_<wbr />DATA</code></td><td className="num">261</td></tr>
+        <tr><td>Stop application</td><td><code>STOP_<wbr />APPL</code></td><td className="num">265</td></tr>
       </tbody>
     </table></div>
     <p>A function code alone is not proof of an attack. Engineers do restart outstations. So the rules grade severity by what the operation can do and by whether the source is on the site’s allowlist:</p>

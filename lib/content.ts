@@ -20,8 +20,13 @@ export const screenshotSizes = {
   demo: '(min-width: 1081px) 720px, (min-width: 1000px) 960px, calc(100vw - 32px)',
   console: '(min-width: 861px) 420px, calc(100vw - 64px)',
 };
-export const team = [
-  { name: 'Muhammad Abdullah', role: 'Project Lead & OT Security', email: 'i232064@isb.nu.edu.pk', primary: true },
+type TeamMember = { name: string; role: string; email: string; primary: boolean; bio?: string; employer?: string; links?: { label: string; href: string }[] };
+export const team: TeamMember[] = [
+  { name: 'Muhammad Abdullah', role: 'Project Lead & OT Security', email: 'i232064@isb.nu.edu.pk', primary: true, employer: 'NovuLabs',
+    bio: 'Information security engineer at NovuLabs with a focus on OT security. Leads the SentinelOT project.', links: [
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/muhammad-abdullah-cys/' },
+    { label: 'GitHub', href: 'https://github.com/gullu17-ai' },
+  ] },
   { name: 'Usman Khan', role: 'Platform & Dashboard Development', email: 'i232069@isb.nu.edu.pk', primary: true },
   { name: 'Momin Amin', role: 'Industrial Lab & Integration', email: 'i232081@isb.nu.edu.pk', primary: false },
 ];

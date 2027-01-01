@@ -29,7 +29,7 @@ export default function Page() {
 
     <h2>There is no honest total</h2>
     <p>Nobody can count every OT detection rule in existence. Commercial rule sets from vendors such as Dragos, Nozomi and Claroty, and paid feeds such as Emerging Threats Pro, are not published in full. Private SOC rules are not public at all. Public projects use different rule models and often translate the same detection from one to another.</p>
-    <p>What we could do was count the public entries we could verify, for the four protocols SentinelOT covers, at fixed revisions, so anyone can repeat the count. The reproducible minimum came to <strong>135 published rule entries</strong>: 35 for Modbus TCP, 44 for DNP3, 27 for S7comm and 29 for EtherNet/IP and CIP.</p>
+    <p>What we could do was count the public entries we could verify, for the four protocols SentinelOT covers, at fixed revisions. One of those sources has since been removed from public view (see the note under the table), so anyone can now repeat only the part of the count that comes from the others. On the day we counted, the minimum came to <strong>135 published rule entries</strong>: 35 for Modbus TCP, 44 for DNP3, 27 for S7comm and 29 for EtherNet/IP and CIP.</p>
     <div className="table-scroll" tabIndex={0}><table className="data-table">
       <caption>Public rule entries by source, as of 4 November 2026</caption>
       <thead><tr><th scope="col">Source</th><th scope="col">Revision</th><th scope="col" className="num">Modbus</th><th scope="col" className="num">DNP3</th><th scope="col" className="num">S7comm</th><th scope="col" className="num">EtherNet/IP</th></tr></thead>

@@ -89,6 +89,7 @@ export default function Home() {
         <div>
           <h2 id="status-title">Honest about where it stands.</h2>
           <p className="lede">The full path runs end to end in our lab, and selected public datasets exercise each protocol. Real-hardware capture and field evaluation come next. We will tell you which is which.</p>
+          <p>See how we <Link href="/research/testing-ics-detection-rules-public-datasets/">test detection rules on public captures</Link> and what <Link href="/research/dnp3-attack-detection-zeek/">DNP3 attack detection with Zeek</Link> showed.</p>
           <div className="hero-actions"><Link className="button secondary" href="/research/">Read the research <Arrow size={16} /></Link><Link className="text-link" href="/product/#hardware">See the sensor concept <Arrow size={16} /></Link></div>
         </div>
         <StatusPanel />

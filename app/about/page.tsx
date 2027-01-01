@@ -31,6 +31,8 @@ export default function About() {
       <div className="team-row">{team.map(person => <article key={person.email} className="person" id={person.name.toLowerCase().replace(/[^a-z0-9]+/g, '-')}>
         <span className="avatar" aria-hidden="true">{person.name.split(' ').map(part => part[0]).join('')}</span>
         <h3>{person.name}</h3><p className="role">{person.role}</p><a href={`mailto:${person.email}`}>{person.email}</a>
+        {person.bio && <p className="person-bio">{person.bio}</p>}
+        {person.links && <p className="person-links">{person.links.map(link => <a key={link.href} href={link.href} rel="me noopener">{link.label}</a>)}</p>}
       </article>)}</div>
       <div className="team-foot"><span>Research project · FAST NUCES Islamabad</span></div>
     </section>
